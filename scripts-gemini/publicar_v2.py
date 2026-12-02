@@ -204,7 +204,7 @@ def cargar_frases_cierre():
       (disponibles, total_disponibles, total_usadas, total_lineas)
     """
     if not FRASES_CIERRE_RUTA.exists():
-        return ["Escríbame sin compromiso para más información."], 1, 0, 1
+        return [], 0, 0, 0
 
     disponibles = []
     total_usadas = 0
@@ -263,6 +263,10 @@ def marcar_frases_en_archivo(frases_a_marcar, ruta=FRASES_CIERRE_RUTA):
     return marcadas
 
 
+class SinFrasesDisponiblesError(RuntimeError):
+    """Error lanzado cuando no quedan frases disponibles en frases_cierre.txt."""
+
+
 def obtener_siguiente_descripcion_aleatoria(banco_frases):
     """
     Extrae 1 o 2 frases del banco disponible (sin reemplazo) para crear una descripción única.
@@ -271,7 +275,7 @@ def obtener_siguiente_descripcion_aleatoria(banco_frases):
       (texto_descripcion, lista_frases_usadas)
     """
     if not banco_frases:
-        return "Escríbame sin compromiso para más información.", []
+        raise SinFrasesDisponiblesError("sin frases disponibles")
 
     frases_elegidas = []
     # Extraer la primera frase disponible
@@ -806,8 +810,9 @@ async def main():
     if args.descripciones_aleatorias:
         banco_frases, total_disp, total_usadas, total_frases = cargar_frases_cierre()
         if total_disp == 0:
-            print(f"⚠️  ATENCIÓN: No quedan frases disponibles en frases_cierre.txt ({total_usadas} usadas).")
-            print(f"    Agrega nuevas frases al archivo o desmarca frases para continuar.")
+            print(f"❌ Error: sin frases disponibles en {FRASES_CIERRE_RUTA} ({total_usadas} usadas).")
+            print(f"   Agrega nuevas frases al archivo o desmarca frases para continuar.")
+            sys.exit(1)
         random.shuffle(banco_frases)  # Barajar para distribución aleatoria sin repetición
         desc_info = f"ALEATORIAS ({total_disp} disponibles, {total_usadas} usadas / {total_frases} totales)"
     else:
@@ -907,7 +912,12 @@ async def main():
                 if args.sin_descripcion:
                     descripcion = ""
                 elif args.descripciones_aleatorias:
-                    descripcion, frases_usadas_en_anuncio = obtener_siguiente_descripcion_aleatoria(banco_frases)
+                    try:
+                        descripcion, frases_usadas_en_anuncio = obtener_siguiente_descripcion_aleatoria(banco_frases)
+                    except SinFrasesDisponiblesError as e:
+                        print(f"\n❌ Error: {e} en {FRASES_CIERRE_RUTA}. Deteniendo publicación.")
+                        guardar_cuenta(args.email, cuenta)
+                        sys.exit(1)
                 else:
                     descripcion = cargar_descripcion(producto, desc_archivo)
 
@@ -1010,7 +1020,12 @@ async def main():
                         if args.sin_descripcion:
                             descripcion = ""
                         elif args.descripciones_aleatorias:
-                            descripcion, frases_usadas_en_anuncio = obtener_siguiente_descripcion_aleatoria(banco_frases)
+                            try:
+                                descripcion, frases_usadas_en_anuncio = obtener_siguiente_descripcion_aleatoria(banco_frases)
+                            except SinFrasesDisponiblesError as e:
+                                print(f"\n❌ Error: {e} en {FRASES_CIERRE_RUTA}. Deteniendo reintentos.")
+                                guardar_cuenta(args.email, cuenta)
+                                sys.exit(1)
                         else:
                             descripcion = cargar_descripcion(producto, desc_archivo)
 
@@ -1067,7 +1082,11 @@ async def main():
             if args.sin_descripcion:
                 desc_mostrar = "[SIN DESCRIPCIÓN]"
             elif args.descripciones_aleatorias:
-                ejemplo, _ = obtener_siguiente_descripcion_aleatoria(banco_preview)
+                try:
+                    ejemplo, _ = obtener_siguiente_descripcion_aleatoria(banco_preview)
+                except SinFrasesDisponiblesError as e:
+                    print(f"\n❌ Error: {e} en {FRASES_CIERRE_RUTA}.")
+                    sys.exit(1)
                 desc_mostrar = f"[ALEATORIA]: \"{ejemplo}\""
             else:
                 desc_mostrar = desc_archivo

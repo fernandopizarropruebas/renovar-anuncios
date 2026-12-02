@@ -1,0 +1,10 @@
+{
+  "nombre": "butacones",
+  "precio": "300",
+  "moneda": "USD",
+  "categoria": [
+    "Hogar",
+    "Muebles"
+  ],
+  "id_original": "264548"
+}

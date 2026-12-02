@@ -1,0 +1,10 @@
+{
+  "nombre": "butaca mecedora",
+  "precio": "370",
+  "moneda": "USD",
+  "categoria": [
+    "Hogar",
+    "Muebles"
+  ],
+  "id_original": "264548"
+}

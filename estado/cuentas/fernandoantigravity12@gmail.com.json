@@ -753,6 +753,230 @@
       "estado": "fallido",
       "url_revolico": null,
       "fecha_publicacion": "2026-10-15T22:24:07.724485"
+    },
+    {
+      "producto": "butaca reclinable-p",
+      "titulo_usado": "butacas reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_5dj2q45dj2q45dj2/Gemini_Generated_Image_5dj2q45dj2q45dj2_v002.jpg"
+      ],
+      "descripcion_usada": "Puede consultarme sin compromiso ni presión.",
+      "fecha_asignacion": "2026-11-27T01:24:07.602866",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130519/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:32:13.266546",
+      "fecha_publicacion": "2026-11-27T01:32:13.266558"
+    },
+    {
+      "producto": "butaca-p",
+      "titulo_usado": "butacas",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_9nixby9nixby9nix/Gemini_Generated_Image_9nixby9nixby9nix_v002.jpg"
+      ],
+      "descripcion_usada": "Estoy atento para cualquier duda o aclaración.",
+      "fecha_asignacion": "2026-11-27T01:24:07.603195",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130507/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:31:06.260577",
+      "fecha_publicacion": "2026-11-27T01:31:06.260591"
+    },
+    {
+      "producto": "butacas reclinables-p",
+      "titulo_usado": "butacon reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_99roqc99roqc99ro/Gemini_Generated_Image_99roqc99roqc99ro_v002.jpg"
+      ],
+      "descripcion_usada": "Con gusto le respondo con sinceridad.",
+      "fecha_asignacion": "2026-11-27T01:24:07.603526",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130526/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:32:45.597146",
+      "fecha_publicacion": "2026-11-27T01:32:45.597156"
+    },
+    {
+      "producto": "butacas-p",
+      "titulo_usado": "butacon",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_adhb6padhb6padhb/Gemini_Generated_Image_adhb6padhb6padhb_v002.jpg"
+      ],
+      "descripcion_usada": "Con gusto le muestro más detalles si hace falta.",
+      "fecha_asignacion": "2026-11-27T01:24:07.603835",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130441/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:25:59.439800",
+      "fecha_publicacion": "2026-11-27T01:25:59.439810"
+    },
+    {
+      "producto": "butacon reclinable-p",
+      "titulo_usado": "butacones reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_fx488wfx488wfx48/Gemini_Generated_Image_fx488wfx488wfx48_v002.jpg"
+      ],
+      "descripcion_usada": "Se entrega con mucha responsabilidad.",
+      "fecha_asignacion": "2026-11-27T01:24:07.604144",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130447/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:26:30.523166",
+      "fecha_publicacion": "2026-11-27T01:26:30.523176"
+    },
+    {
+      "producto": "butacon-p",
+      "titulo_usado": "butacones",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_j41q9ij41q9ij41q/Gemini_Generated_Image_j41q9ij41q9ij41q_v002.jpg"
+      ],
+      "descripcion_usada": "Quedo atento a sus mensajes y le respondo con gusto.",
+      "fecha_asignacion": "2026-11-27T01:24:07.604459",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130491/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:29:52.943007",
+      "fecha_publicacion": "2026-11-27T01:29:52.943017"
+    },
+    {
+      "producto": "butacones reclinables-p",
+      "titulo_usado": "Sofa cama personal",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_h754pph754pph754/Gemini_Generated_Image_h754pph754pph754_v002.jpg"
+      ],
+      "descripcion_usada": "Gracias por considerar este producto.",
+      "fecha_asignacion": "2026-11-27T01:24:07.604776",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130470/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:28:11.856595",
+      "fecha_publicacion": "2026-11-27T01:28:11.856606"
+    },
+    {
+      "producto": "butacones-p",
+      "titulo_usado": "Sofa cama",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_hikyz5hikyz5hiky/Gemini_Generated_Image_hikyz5hikyz5hiky_v002.jpg"
+      ],
+      "descripcion_usada": "Puede pedirme más fotos y detalles. Puede preguntarme cualquier cosa.",
+      "fecha_asignacion": "2026-11-27T01:24:07.605088",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130463/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:27:37.389988",
+      "fecha_publicacion": "2026-11-27T01:27:37.389998"
+    },
+    {
+      "producto": "sofa cama personal-p",
+      "titulo_usado": "Sofa personal",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_l2h9anl2h9anl2h9/Gemini_Generated_Image_l2h9anl2h9anl2h9_v002.jpg"
+      ],
+      "descripcion_usada": "Si quiere, le mando más fotos del producto. Se puede revisar antes de cerrar la compra.",
+      "fecha_asignacion": "2026-11-27T01:24:07.605396",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130480/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:28:46.178781",
+      "fecha_publicacion": "2026-11-27T01:28:46.178790"
+    },
+    {
+      "producto": "sofa cama-p",
+      "titulo_usado": "Sofa una plaza",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_k2tkbzk2tkbzk2tk/Gemini_Generated_Image_k2tkbzk2tkbzk2tk_v002.jpg"
+      ],
+      "descripcion_usada": "No dude en preguntar, siempre respondo. Producto tal cual se ve en las fotos.",
+      "fecha_asignacion": "2026-11-27T01:24:07.605724",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130434/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:25:23.360226",
+      "fecha_publicacion": "2026-11-27T01:25:23.360235"
+    },
+    {
+      "producto": "sofa personal-p",
+      "titulo_usado": "Sofa",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_nxqkqznxqkqznxqk/Gemini_Generated_Image_nxqkqznxqkqznxqk_v002.jpg"
+      ],
+      "descripcion_usada": "Con mucho gusto le respondo.",
+      "fecha_asignacion": "2026-11-27T01:24:07.606032",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130532/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:33:17.525482",
+      "fecha_publicacion": "2026-11-27T01:33:17.525491"
+    },
+    {
+      "producto": "sofa una plaza-p",
+      "titulo_usado": "Sofas personales",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_nybfidnybfidnybf/Gemini_Generated_Image_nybfidnybfidnybf_v002.jpg"
+      ],
+      "descripcion_usada": "Tengo disponibilidad para atender su solicitud.",
+      "fecha_asignacion": "2026-11-27T01:24:07.606336",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130512/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:31:38.949178",
+      "fecha_publicacion": "2026-11-27T01:31:38.949188"
+    },
+    {
+      "producto": "sofa-p",
+      "titulo_usado": "Sofas una plaza",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_qf2c0qqf2c0qqf2c/Gemini_Generated_Image_qf2c0qqf2c0qqf2c_v002.jpg"
+      ],
+      "descripcion_usada": "Tengo más productos disponibles también.",
+      "fecha_asignacion": "2026-11-27T01:24:07.606655",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130502/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:30:26.908458",
+      "fecha_publicacion": "2026-11-27T01:30:26.908469"
+    },
+    {
+      "producto": "sofas personales-p",
+      "titulo_usado": "Sofas",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_y952tty952tty952/Gemini_Generated_Image_y952tty952tty952_v002.jpg"
+      ],
+      "descripcion_usada": "Se puede ver directamente si desea. La entrega puede acomodarse según su horario.",
+      "fecha_asignacion": "2026-11-27T01:24:07.606976",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130486/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:29:22.590650",
+      "fecha_publicacion": "2026-11-27T01:29:22.590660"
+    },
+    {
+      "producto": "sofas una plaza-p",
+      "titulo_usado": "butaca reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_yeq3m3yeq3m3yeq3/Gemini_Generated_Image_yeq3m3yeq3m3yeq3_v002.jpg"
+      ],
+      "descripcion_usada": "Se puede concertar entrega según su horario.",
+      "fecha_asignacion": "2026-11-27T01:24:07.607285",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130536/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:33:48.719657",
+      "fecha_publicacion": "2026-11-27T01:33:48.719667"
+    },
+    {
+      "producto": "sofas-p",
+      "titulo_usado": "butaca",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_yu8ioryu8ioryu8i/Gemini_Generated_Image_yu8ioryu8ioryu8i_v002.jpg"
+      ],
+      "descripcion_usada": "Muy buena opción si busca algo funcional.",
+      "fecha_asignacion": "2026-11-27T01:24:07.607611",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59130454/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-11-27T01:27:01.771687",
+      "fecha_publicacion": "2026-11-27T01:27:01.771698"
     }
   ]
 }

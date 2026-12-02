@@ -54,9 +54,12 @@
       ],
       "descripcion_usada": "descripcion_base.txt",
       "fecha_asignacion": "2026-10-01T13:22:35.115126",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-01T13:38:13.426572"
+      "fecha_publicacion": "2026-10-01T13:38:13.426572",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-02T09:37:31.688622",
+      "ultimo_error": "No se encontraron imágenes"
     },
     {
       "producto": "mesa de centro",
@@ -87,9 +90,12 @@
       ],
       "descripcion_usada": "descripcion_base.txt",
       "fecha_asignacion": "2026-10-01T13:22:35.128523",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-01T13:43:18.499509"
+      "fecha_publicacion": "2026-10-01T13:43:18.499509",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-02T09:37:31.703835",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "mesa_de_oficina-100cm",
@@ -120,9 +126,12 @@
       ],
       "descripcion_usada": "descripcion_base.txt",
       "fecha_asignacion": "2026-10-01T13:22:35.138246",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-01T13:39:13.170546"
+      "fecha_publicacion": "2026-10-01T13:39:13.170546",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-02T09:37:31.707059",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "piscina",
@@ -373,9 +382,12 @@
       ],
       "descripcion_usada": "Si le interesa, le respondo enseguida. Estoy disponible para atenderle convenientemente.",
       "fecha_asignacion": "2026-10-13T01:38:34.477086",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-13T01:49:17.206758"
+      "fecha_publicacion": "2026-10-13T01:49:17.206758",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-02T09:37:31.694646",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "mesas de maquillaje",
@@ -385,9 +397,12 @@
       ],
       "descripcion_usada": "Se puede revisar con tranquilidad.",
       "fecha_asignacion": "2026-10-13T01:38:34.477494",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-13T01:48:17.016195"
+      "fecha_publicacion": "2026-10-13T01:48:17.016195",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-02T09:37:31.701219",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "tocador",
@@ -445,9 +460,12 @@
       ],
       "descripcion_usada": "No hay problema en contar con más detalles.",
       "fecha_asignacion": "2026-10-14T11:35:05.795295",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-14T11:37:37.595883"
+      "fecha_publicacion": "2026-10-14T11:37:37.595883",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-02T09:37:31.697530",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "Escaparate-metalico",
@@ -529,9 +547,12 @@
       ],
       "descripcion_usada": "Es una oferta que merece la pena ver.",
       "fecha_asignacion": "2026-10-14T11:35:05.798157",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-14T11:36:45.066453"
+      "fecha_publicacion": "2026-10-14T11:36:45.066453",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-02T09:37:31.691572",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "colset-m",
@@ -724,6 +745,587 @@
       "estado": "publicado",
       "url_revolico": "https://www.revolico.com/item/58161510/_/manage?action=created",
       "fecha_publicacion": "2026-10-15T22:46:10.391304"
+    },
+    {
+      "producto": "juego de patio-A",
+      "titulo_usado": "juego de patio",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_2ea4g22ea4g22ea4/1Gemini_Generated_Image_2ea4g22ea4g22ea4_v008.jpg",
+        "variantes_Gemini_Generated_Image_6s2qbm6s2qbm6s2q/Gemini_Generated_Image_6s2qbm6s2qbm6s2q_v008.jpg"
+      ],
+      "descripcion_usada": "Para mayor tranquilidad, me avisa por este medio y coordinamos horario.",
+      "fecha_asignacion": "2026-12-02T09:14:59.159323",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59258905/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:18:40.970210",
+      "fecha_publicacion": "2026-12-02T09:18:40.970221"
+    },
+    {
+      "producto": "juego de sala-A",
+      "titulo_usado": "juego de sala",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_9c6lf49c6lf49c6l/1Gemini_Generated_Image_9c6lf49c6lf49c6l_v008.jpg",
+        "variantes_Gemini_Generated_Image_3creje3creje3cre/Gemini_Generated_Image_3creje3creje3cre_v008.jpg"
+      ],
+      "descripcion_usada": "Si le llama la atención, escríbame cuando guste, respondo en orden de llegada. En caso de tener alguna pregunta, escríbame un mensaje y lo atendemos enseguida.",
+      "fecha_asignacion": "2026-12-02T09:14:59.159874",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59258885/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:18:09.721025",
+      "fecha_publicacion": "2026-12-02T09:18:09.721035"
+    },
+    {
+      "producto": "juego de terraza-A",
+      "titulo_usado": "juego de terraza",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_5xu63z5xu63z5xu6/1Gemini_Generated_Image_5xu63z5xu63z5xu6_v008.jpg",
+        "variantes_Gemini_Generated_Image_denp87denp87denp/Gemini_Generated_Image_denp87denp87denp_v008.jpg"
+      ],
+      "descripcion_usada": "En caso de que le sirva, escríbame y buscamos la vía más cómoda de entrega.",
+      "fecha_asignacion": "2026-12-02T09:14:59.160403",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259083/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:23:38.348706",
+      "fecha_publicacion": "2026-12-02T09:23:38.348716"
+    },
+    {
+      "producto": "juegos de patio-A",
+      "titulo_usado": "juegos de patio",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_9k8m4g9k8m4g9k8m/1Gemini_Generated_Image_9k8m4g9k8m4g9k8m_v008.jpg",
+        "variantes_Gemini_Generated_Image_6be65d6be65d6be6/Gemini_Generated_Image_6be65d6be65d6be6_v008.jpg"
+      ],
+      "descripcion_usada": "Si le interesa el artículo, avísame por aquí mismo y cuadramos la entrega.",
+      "fecha_asignacion": "2026-12-02T09:14:59.160936",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59258799/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:15:56.115577",
+      "fecha_publicacion": "2026-12-02T09:15:56.115588"
+    },
+    {
+      "producto": "juegos de sala-A",
+      "titulo_usado": "juegos de sala",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_82uv2d82uv2d82uv/1Gemini_Generated_Image_82uv2d82uv2d82uv_v008.jpg",
+        "variantes_Gemini_Generated_Image_7lg3227lg3227lg3/Gemini_Generated_Image_7lg3227lg3227lg3_v008.jpg"
+      ],
+      "descripcion_usada": "El precio está súper competitivo para su estado. Aprovéchelo antes de que se venda.",
+      "fecha_asignacion": "2026-12-02T09:14:59.161475",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259319/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:30:15.338906",
+      "fecha_publicacion": "2026-12-02T09:30:15.338915"
+    },
+    {
+      "producto": "juegos de terraza-A",
+      "titulo_usado": "juegos de terraza",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_hac25hac25hac25h/1Gemini_Generated_Image_hac25hac25hac25h_v008.jpg",
+        "variantes_Gemini_Generated_Image_7498vq7498vq7498/Gemini_Generated_Image_7498vq7498vq7498_v008.jpg"
+      ],
+      "descripcion_usada": "Si necesita envío a domicilio, me escribe y con gusto le envío fotos adicionales.",
+      "fecha_asignacion": "2026-12-02T09:14:59.162002",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259504/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:36:14.935402",
+      "fecha_publicacion": "2026-12-02T09:36:14.935412"
+    },
+    {
+      "producto": "mecedor",
+      "titulo_usado": "mecedoras reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_1ev3by1ev3by1ev3/Gemini_Generated_Image_1ev3by1ev3by1ev3_v008.jpg",
+        "variantes_Gemini_Generated_Image_fx8nj7fx8nj7fx8n/Gemini_Generated_Image_fx8nj7fx8nj7fx8n_v008.jpg"
+      ],
+      "descripcion_usada": "Si necesita que se lo acerquen, consultamos el costo del envío.",
+      "fecha_asignacion": "2026-12-02T09:14:59.162519",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259365/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:31:49.613483",
+      "fecha_publicacion": "2026-12-02T09:31:49.613493"
+    },
+    {
+      "producto": "mecedor reclinable",
+      "titulo_usado": "mecedora reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_4dcy9l4dcy9l4dcy (1)/Gemini_Generated_Image_4dcy9l4dcy9l4dcy (1)_v008.jpg"
+      ],
+      "descripcion_usada": "Puede revisar todo al momento de recibir. No dude en escribirme.",
+      "fecha_asignacion": "2026-12-02T09:14:59.162833",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259001/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:21:21.091411",
+      "fecha_publicacion": "2026-12-02T09:21:21.091421"
+    },
+    {
+      "producto": "mecedora",
+      "titulo_usado": "mecedoras",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_4dcy9l4dcy9l4dcy/Gemini_Generated_Image_4dcy9l4dcy9l4dcy_v008.jpg",
+        "variantes_Gemini_Generated_Image_gz2nbmgz2nbmgz2n/Gemini_Generated_Image_gz2nbmgz2nbmgz2n_v008.jpg"
+      ],
+      "descripcion_usada": "Tengo muy buena disponibilidad esta semana. Quedo pendiente de su mensaje.",
+      "fecha_asignacion": "2026-12-02T09:14:59.163354",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59258859/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:17:35.412075",
+      "fecha_publicacion": "2026-12-02T09:17:35.412086"
+    },
+    {
+      "producto": "mecedora reclinable",
+      "titulo_usado": "mecedoras reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_4y1m4k4y1m4k4y1m/Gemini_Generated_Image_4y1m4k4y1m4k4y1m_v008.jpg"
+      ],
+      "descripcion_usada": "En caso de que le sirva, me deja saber su zona y vemos cómo hacérselo llegar.",
+      "fecha_asignacion": "2026-12-02T09:14:59.163672",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259145/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:25:19.737481",
+      "fecha_publicacion": "2026-12-02T09:25:19.737495"
+    },
+    {
+      "producto": "mecedoras",
+      "titulo_usado": "mecedores",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_8hb9sn8hb9sn8hb9/Gemini_Generated_Image_8hb9sn8hb9sn8hb9_v008.jpg"
+      ],
+      "descripcion_usada": "Si está evaluando comprarlo, consulte sin compromiso alguno, respondo rápido.",
+      "fecha_asignacion": "2026-12-02T09:14:59.163969",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259303/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:29:39.976692",
+      "fecha_publicacion": "2026-12-02T09:29:39.976704"
+    },
+    {
+      "producto": "mecedoras reclinables",
+      "titulo_usado": "mecedores reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_i9nygdi9nygdi9ny (1)/Gemini_Generated_Image_i9nygdi9nygdi9ny (1)_v008.jpg"
+      ],
+      "descripcion_usada": "Un artículo que cumple perfectamente con lo que promete.",
+      "fecha_asignacion": "2026-12-02T09:14:59.164276",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259401/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:32:54.739906",
+      "fecha_publicacion": "2026-12-02T09:32:54.739917"
+    },
+    {
+      "producto": "mecedores",
+      "titulo_usado": "sillon",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_iwi2c8iwi2c8iwi2/Gemini_Generated_Image_iwi2c8iwi2c8iwi2_v008.jpg"
+      ],
+      "descripcion_usada": "Si está evaluando comprarlo, consulte disponibilidad ahora antes de que se vaya.",
+      "fecha_asignacion": "2026-12-02T09:14:59.164586",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259227/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:27:29.119255",
+      "fecha_publicacion": "2026-12-02T09:27:29.119267"
+    },
+    {
+      "producto": "mecedores reclinables",
+      "titulo_usado": "sillon reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_p64kvep64kvep64k/Gemini_Generated_Image_p64kvep64kvep64k_v008.jpg"
+      ],
+      "descripcion_usada": "Respondo rápido por mensaje o WhatsApp. Estoy a su entera disposición.",
+      "fecha_asignacion": "2026-12-02T09:14:59.164892",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259516/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:36:48.945055",
+      "fecha_publicacion": "2026-12-02T09:36:48.945065"
+    },
+    {
+      "producto": "mesa de plastico",
+      "titulo_usado": "mesa",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_8lgzog8lgzog8lgz/Gemini_Generated_Image_8lgzog8lgzog8lgz_v008.jpg"
+      ],
+      "descripcion_usada": "Si necesita resolver rápido, me avisa por este medio y coordinamos horario.",
+      "fecha_asignacion": "2026-12-02T09:14:59.165195",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259384/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:32:23.662072",
+      "fecha_publicacion": "2026-12-02T09:32:23.662082"
+    },
+    {
+      "producto": "mesa de trabajo",
+      "titulo_usado": "mesas de plastico",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_ue3my3ue3my3ue3m/Gemini_Generated_Image_ue3my3ue3my3ue3m_v008.jpg"
+      ],
+      "descripcion_usada": "Todo claro desde el primer mensaje.",
+      "fecha_asignacion": "2026-12-02T09:14:59.165514",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259248/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:27:59.012897",
+      "fecha_publicacion": "2026-12-02T09:27:59.012908"
+    },
+    {
+      "producto": "mesa plegable",
+      "titulo_usado": "mesas de trabajo",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_v4tib3v4tib3v4ti/Gemini_Generated_Image_v4tib3v4tib3v4ti_v008.jpg"
+      ],
+      "descripcion_usada": "Para mayor tranquilidad, me escribe y con gusto le envío fotos adicionales.",
+      "fecha_asignacion": "2026-12-02T09:14:59.165824",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259120/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:24:42.384443",
+      "fecha_publicacion": "2026-12-02T09:24:42.384454"
+    },
+    {
+      "producto": "mesa portatil",
+      "titulo_usado": "mesas plegables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_p2uuijp2uuijp2uu/Gemini_Generated_Image_p2uuijp2uuijp2uu_v008.jpg"
+      ],
+      "descripcion_usada": "Para cerrar trato hoy mismo, me escribe y con gusto le envío fotos adicionales.",
+      "fecha_asignacion": "2026-12-02T09:14:59.166157",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259211/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:26:58.969709",
+      "fecha_publicacion": "2026-12-02T09:26:58.969719"
+    },
+    {
+      "producto": "mesas de plastico",
+      "titulo_usado": "mesas",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_xtyxwpxtyxwpxtyx/Gemini_Generated_Image_xtyxwpxtyxwpxtyx_v008.jpg"
+      ],
+      "descripcion_usada": "Si desea concretar hoy, me escribe al privado y le doy todos los pormenores.",
+      "fecha_asignacion": "2026-12-02T09:14:59.166474",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59258979/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:20:49.207673",
+      "fecha_publicacion": "2026-12-02T09:20:49.207684"
+    },
+    {
+      "producto": "mesas de trabajo",
+      "titulo_usado": "mesa de trabajo",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_g7d3cog7d3cog7d3/Gemini_Generated_Image_g7d3cog7d3cog7d3_v008.jpg"
+      ],
+      "descripcion_usada": "Le muestro más fotos reales por WhatsApp si las necesita. Para coordinar sin demora, pregunte con confianza, estoy atento al chat.",
+      "fecha_asignacion": "2026-12-02T09:14:59.166774",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259022/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:21:56.063546",
+      "fecha_publicacion": "2026-12-02T09:21:56.063560"
+    },
+    {
+      "producto": "mesas plegables",
+      "titulo_usado": "mesa de trabajo",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_udb9h5udb9h5udb9/Gemini_Generated_Image_udb9h5udb9h5udb9_v008.jpg"
+      ],
+      "descripcion_usada": "Si necesita envío a domicilio, me tira un mensaje y acordamos punto de encuentro.",
+      "fecha_asignacion": "2026-12-02T09:14:59.167082",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259418/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:33:27.154847",
+      "fecha_publicacion": "2026-12-02T09:33:27.154857"
+    },
+    {
+      "producto": "mesas portatiles",
+      "titulo_usado": "mesa plegable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_lx8k4blx8k4blx8k/Gemini_Generated_Image_lx8k4blx8k4blx8k_v008.jpg"
+      ],
+      "descripcion_usada": "Entregas seguras y coordinadas directamente con usted.",
+      "fecha_asignacion": "2026-12-02T09:14:59.167388",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59258819/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:16:29.761296",
+      "fecha_publicacion": "2026-12-02T09:16:29.761307"
+    },
+    {
+      "producto": "mueble de patio-A",
+      "titulo_usado": "mueble de sala",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_cauamucauamucaua/1Gemini_Generated_Image_cauamucauamucaua_v008.jpg",
+        "variantes_Gemini_Generated_Image_h4wfyth4wfyth4wf/Gemini_Generated_Image_h4wfyth4wfyth4wf_v008.jpg"
+      ],
+      "descripcion_usada": "Si le llama la atención, me escribe y con gusto le envío fotos adicionales.",
+      "fecha_asignacion": "2026-12-02T09:14:59.167914",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59258946/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:19:45.322536",
+      "fecha_publicacion": "2026-12-02T09:19:45.322548"
+    },
+    {
+      "producto": "mueble de sala-A",
+      "titulo_usado": "mueble de sala",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_hnrkjxhnrkjxhnrk/1Gemini_Generated_Image_hnrkjxhnrkjxhnrk_v008.jpg",
+        "variantes_Gemini_Generated_Image_edwfbmedwfbmedwf/Gemini_Generated_Image_edwfbmedwfbmedwf_v008.jpg"
+      ],
+      "descripcion_usada": "En caso de que le sirva, hablemos por el chat y aclaramos cualquier punto.",
+      "fecha_asignacion": "2026-12-02T09:14:59.168423",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259534/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:37:20.243166",
+      "fecha_publicacion": "2026-12-02T09:37:20.243178"
+    },
+    {
+      "producto": "mueble de terraza-A",
+      "titulo_usado": "mueble de terraza",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_gbnx61gbnx61gbnx/1Gemini_Generated_Image_gbnx61gbnx61gbnx_v008.jpg",
+        "variantes_Gemini_Generated_Image_jggq1ijggq1ijggq/Gemini_Generated_Image_jggq1ijggq1ijggq_v008.jpg"
+      ],
+      "descripcion_usada": "Puedo enviarle más detalles si lo requiere. Será un gusto atenderle.",
+      "fecha_asignacion": "2026-12-02T09:14:59.168938",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259448/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:34:34.428771",
+      "fecha_publicacion": "2026-12-02T09:34:34.428782"
+    },
+    {
+      "producto": "muebles de patio-A",
+      "titulo_usado": "muebles de patio",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_l85skgl85skgl85s/1Gemini_Generated_Image_l85skgl85skgl85s_v008.jpg",
+        "variantes_Gemini_Generated_Image_mz2xl0mz2xl0mz2x/Gemini_Generated_Image_mz2xl0mz2xl0mz2x_v008.jpg"
+      ],
+      "descripcion_usada": "Puedo enviarle más detalles si lo requiere. No dude en escribirme.",
+      "fecha_asignacion": "2026-12-02T09:14:59.169461",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259489/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:35:41.509483",
+      "fecha_publicacion": "2026-12-02T09:35:41.509493"
+    },
+    {
+      "producto": "muebles de sala-A",
+      "titulo_usado": "muebles de sala",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_psayzzpsayzzpsay/1Gemini_Generated_Image_psayzzpsayzzpsay_v008.jpg",
+        "variantes_Gemini_Generated_Image_mwpul5mwpul5mwpu/Gemini_Generated_Image_mwpul5mwpul5mwpu_v008.jpg"
+      ],
+      "descripcion_usada": "Si tiene alguna duda puntual, consúlteme sin pena.",
+      "fecha_asignacion": "2026-12-02T09:14:59.169961",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259194/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:26:27.715152",
+      "fecha_publicacion": "2026-12-02T09:26:27.715162"
+    },
+    {
+      "producto": "muebles de terraza-A",
+      "titulo_usado": "muebles de terraza",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_p0sc63p0sc63p0sc/1Gemini_Generated_Image_p0sc63p0sc63p0sc_v008.jpg",
+        "variantes_Gemini_Generated_Image_u5v3ghu5v3ghu5v3/Gemini_Generated_Image_u5v3ghu5v3ghu5v3_v008.jpg"
+      ],
+      "descripcion_usada": "Puedo enviarle más detalles si lo requiere. Estoy a su entera disposición.",
+      "fecha_asignacion": "2026-12-02T09:14:59.170482",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59258840/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:17:00.357477",
+      "fecha_publicacion": "2026-12-02T09:17:00.357487"
+    },
+    {
+      "producto": "set de sala-A",
+      "titulo_usado": "set de sala",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_up93veup93veup93/1Gemini_Generated_Image_up93veup93veup93_v008.jpg",
+        "variantes_Gemini_Generated_Image_v3evjfv3evjfv3ev/Gemini_Generated_Image_v3evjfv3evjfv3ev_v008.jpg"
+      ],
+      "descripcion_usada": "Si prefiere verlo antes, escríbame un mensaje y lo atendemos enseguida.",
+      "fecha_asignacion": "2026-12-02T09:14:59.171004",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259334/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:30:48.724725",
+      "fecha_publicacion": "2026-12-02T09:30:48.724734"
+    },
+    {
+      "producto": "set de terraza-A",
+      "titulo_usado": "set de terraza",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_xsw32bxsw32bxsw3/1Gemini_Generated_Image_xsw32bxsw32bxsw3_v008.jpg",
+        "variantes_Gemini_Generated_Image_vbkckkvbkckkvbkc/Gemini_Generated_Image_vbkckkvbkckkvbkc_v008.jpg"
+      ],
+      "descripcion_usada": "Si desea concretar hoy, consulte disponibilidad ahora antes de que se vaya. En caso de tener alguna pregunta, me escribe al privado y le doy todos los pormenores.",
+      "fecha_asignacion": "2026-12-02T09:14:59.171531",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259468/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:35:06.124861",
+      "fecha_publicacion": "2026-12-02T09:35:06.124872"
+    },
+    {
+      "producto": "sillon",
+      "titulo_usado": "sillones",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_i9nygdi9nygdi9ny/Gemini_Generated_Image_i9nygdi9nygdi9ny_v008.jpg",
+        "variantes_Gemini_Generated_Image_rbxrq1rbxrq1rbxr/Gemini_Generated_Image_rbxrq1rbxrq1rbxr_v008.jpg"
+      ],
+      "descripcion_usada": "Trato directo con el vendedor, rápido y confiable.",
+      "fecha_asignacion": "2026-12-02T09:14:59.172030",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59258924/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:19:11.740639",
+      "fecha_publicacion": "2026-12-02T09:19:11.740649"
+    },
+    {
+      "producto": "sillon reclinable",
+      "titulo_usado": "sillones reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_r21unfr21unfr21u/Gemini_Generated_Image_r21unfr21unfr21u_v008.jpg"
+      ],
+      "descripcion_usada": "Para mayor tranquilidad, me escribe al privado y le doy todos los pormenores.",
+      "fecha_asignacion": "2026-12-02T09:14:59.172330",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259064/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:23:02.882293",
+      "fecha_publicacion": "2026-12-02T09:23:02.882303"
+    },
+    {
+      "producto": "sillones",
+      "titulo_usado": "mecedor",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_mts1v5mts1v5mts1/Gemini_Generated_Image_mts1v5mts1v5mts1_v008.jpg"
+      ],
+      "descripcion_usada": "Excelente opción para uso diario.",
+      "fecha_asignacion": "2026-12-02T09:14:59.172642",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259286/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:29:07.521027",
+      "fecha_publicacion": "2026-12-02T09:29:07.521037"
+    },
+    {
+      "producto": "sillones reclinables",
+      "titulo_usado": "mecedor reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_llh8kllh8kllh8kl/Gemini_Generated_Image_llh8kllh8kllh8kl_v008.jpg"
+      ],
+      "descripcion_usada": "Si busca calidad a buen precio, contácteme sin pena y revisamos los detalles.",
+      "fecha_asignacion": "2026-12-02T09:14:59.172938",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259269/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:28:30.432995",
+      "fecha_publicacion": "2026-12-02T09:28:30.433006"
+    },
+    {
+      "producto": "sombrilla",
+      "titulo_usado": "sombrillas de terraza",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_ekzvoxekzvoxekzv/1Gemini_Generated_Image_ekzvoxekzvoxekzv_v008.jpg",
+        "variantes_Gemini_Generated_Image_1zod201zod201zod/Gemini_Generated_Image_1zod201zod201zod_v008.jpg"
+      ],
+      "descripcion_usada": "Si necesita resolver rápido, avísame por aquí mismo y cuadramos la entrega. Si le llama la atención, me avisa por este medio y coordinamos horario.",
+      "fecha_asignacion": "2026-12-02T09:14:59.173469",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259435/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:34:04.218826",
+      "fecha_publicacion": "2026-12-02T09:34:04.218836"
+    },
+    {
+      "producto": "sombrilla de patio",
+      "titulo_usado": "sombrilla",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_lcfu8clcfu8clcfu/Gemini_Generated_Image_lcfu8clcfu8clcfu_v008.jpg"
+      ],
+      "descripcion_usada": "Puede revisar todo al momento de recibir. Coordinamos cuando usted disponga.",
+      "fecha_asignacion": "2026-12-02T09:14:59.173774",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59258963/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:20:18.336143",
+      "fecha_publicacion": "2026-12-02T09:20:18.336154"
+    },
+    {
+      "producto": "sombrilla de terraza",
+      "titulo_usado": "sombrillas de terraza",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_8oam1c8oam1c8oam/Gemini_Generated_Image_8oam1c8oam1c8oam_v008.jpg",
+        "variantes_Gemini_Generated_Image_oro2cworo2cworo2/Gemini_Generated_Image_oro2cworo2cworo2_v008.jpg"
+      ],
+      "descripcion_usada": "Para cerrar trato hoy mismo, hablemos por el chat y aclaramos cualquier punto.",
+      "fecha_asignacion": "2026-12-02T09:14:59.174281",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259097/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:24:09.722116",
+      "fecha_publicacion": "2026-12-02T09:24:09.722127"
+    },
+    {
+      "producto": "sombrillas",
+      "titulo_usado": "sombrilla de terraza",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_tje85ttje85ttje8/1Gemini_Generated_Image_tje85ttje85ttje8_v008.jpg",
+        "variantes_Gemini_Generated_Image_9nvi149nvi149nvi/Gemini_Generated_Image_9nvi149nvi149nvi_v008.jpg"
+      ],
+      "descripcion_usada": "Atención directa, sin intermediarios ni vueltas. En caso de querer más fotos, pregunte con confianza, estoy atento al chat.",
+      "fecha_asignacion": "2026-12-02T09:14:59.174796",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259051/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:22:30.243750",
+      "fecha_publicacion": "2026-12-02T09:22:30.243761"
+    },
+    {
+      "producto": "sombrillas de patio",
+      "titulo_usado": "sombrilla de patio",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_59y5x659y5x659y5/Gemini_Generated_Image_59y5x659y5x659y5_v008.jpg",
+        "variantes_Gemini_Generated_Image_udrv2tudrv2tudrv/Gemini_Generated_Image_udrv2tudrv2tudrv_v008.jpg"
+      ],
+      "descripcion_usada": "Si quiere más información, me escribe al privado y le doy todos los pormenores.",
+      "fecha_asignacion": "2026-12-02T09:14:59.175298",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259169/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:25:53.224033",
+      "fecha_publicacion": "2026-12-02T09:25:53.224044"
+    },
+    {
+      "producto": "sombrillas de terraza",
+      "titulo_usado": "sombrilla de patio",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_74yxph74yxph74yx/Gemini_Generated_Image_74yxph74yxph74yx_v008.jpg"
+      ],
+      "descripcion_usada": "Si quiere más información, escríbame y buscamos la vía más cómoda de entrega.",
+      "fecha_asignacion": "2026-12-02T09:14:59.175605",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59259348/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-02T09:31:20.292470",
+      "fecha_publicacion": "2026-12-02T09:31:20.292481"
     }
   ]
 }
