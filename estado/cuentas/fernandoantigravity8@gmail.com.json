@@ -1559,6 +1559,365 @@
       "intentos": 1,
       "fecha_ultimo_intento": "2026-12-01T23:14:58.835973",
       "fecha_publicacion": "2026-12-01T23:14:58.835985"
+    },
+    {
+      "producto": "butaca mecedora-g",
+      "titulo_usado": "sillon",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_pxvldwpxvldwpxvl/Gemini_Generated_Image_pxvldwpxvldwpxvl_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.099295",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "butaca reclinable-g",
+      "titulo_usado": "sillon reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_5a644s5a644s5a64/Gemini_Generated_Image_5a644s5a644s5a64_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.099649",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "butaca-g",
+      "titulo_usado": "sillon",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_4ff6ap4ff6ap4ff6/Gemini_Generated_Image_4ff6ap4ff6ap4ff6_v010.jpg"
+      ],
+      "descripcion_usada": "Coordinamos la entrega en toda la ciudad.",
+      "fecha_asignacion": "2026-12-06T20:49:45.099977",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59369704/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-06T20:54:28.210988",
+      "fecha_publicacion": "2026-12-06T20:54:28.210999"
+    },
+    {
+      "producto": "butacas reclinables-g",
+      "titulo_usado": "sillones",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_px3qlfpx3qlfpx3q/Gemini_Generated_Image_px3qlfpx3qlfpx3q_v010.jpg"
+      ],
+      "descripcion_usada": "Mercancía en excelente estado y bien cuidado.",
+      "fecha_asignacion": "2026-12-06T20:49:45.100291",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59369718/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-06T20:55:01.388889",
+      "fecha_publicacion": "2026-12-06T20:55:01.388905"
+    },
+    {
+      "producto": "butacas-g",
+      "titulo_usado": "butaca mecedora",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_6wwxip6wwxip6wwx/Gemini_Generated_Image_6wwxip6wwxip6wwx_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.100625",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "butacon reclinable mecedor-g",
+      "titulo_usado": "butaca mecedora",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_rya39hrya39hrya3/Gemini_Generated_Image_rya39hrya39hrya3_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.100949",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "butacon reclinable-g",
+      "titulo_usado": "butacas reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_7tzs6b7tzs6b7tzs/Gemini_Generated_Image_7tzs6b7tzs6b7tzs_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.101260",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "butacon-g",
+      "titulo_usado": "butaca",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_96bt9n96bt9n96bt/Gemini_Generated_Image_96bt9n96bt9n96bt_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.101582",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "butacones reclinables-g",
+      "titulo_usado": "mecedores",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_9naef19naef19nae/Gemini_Generated_Image_9naef19naef19nae_v010.jpg"
+      ],
+      "descripcion_usada": "Trato directo para su mayor comodidad.",
+      "fecha_asignacion": "2026-12-06T20:49:45.101885",
+      "estado": "fallido_definitivo",
+      "url_revolico": null,
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-06T21:06:21.636122",
+      "ultimo_error": "Fallo en reintento automático"
+    },
+    {
+      "producto": "butacones-g",
+      "titulo_usado": "butacas",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_66gq8166gq8166gq/Gemini_Generated_Image_66gq8166gq8166gq_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.102215",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "cama",
+      "titulo_usado": "cama",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_3by4k53by4k53by4/Gemini_Generated_Image_3by4k53by4k53by4_v010.jpg"
+      ],
+      "descripcion_usada": "Comodidad, diseño y durabilidad en un solo producto.",
+      "fecha_asignacion": "2026-12-06T20:49:45.102565",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59369685/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-06T20:53:14.663649",
+      "fecha_publicacion": "2026-12-06T20:53:14.663660"
+    },
+    {
+      "producto": "cama camera",
+      "titulo_usado": "cama",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_4ml6084ml6084ml6/Gemini_Generated_Image_4ml6084ml6084ml6_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.102869",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "cama con gavetas",
+      "titulo_usado": "cama con gavetas",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_330wyz330wyz330w/Gemini_Generated_Image_330wyz330wyz330w_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.103177",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "cama con luz led",
+      "titulo_usado": "cama con luz led",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_87037k87037k8703/Gemini_Generated_Image_87037k87037k8703_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.103497",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "cama importada",
+      "titulo_usado": "cama importada",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_pqkz9ppqkz9ppqkz/Gemini_Generated_Image_pqkz9ppqkz9ppqkz_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.103801",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "camas",
+      "titulo_usado": "camas",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_qioah8qioah8qioa/Gemini_Generated_Image_qioah8qioah8qioa_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.104105",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "camas con gavetas",
+      "titulo_usado": "camas con gavetas",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_s0sg0ls0sg0ls0sg/Gemini_Generated_Image_s0sg0ls0sg0ls0sg_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.104412",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "camas con luz led",
+      "titulo_usado": "camas con luz led",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_yj32nhyj32nhyj32/Gemini_Generated_Image_yj32nhyj32nhyj32_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.104722",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "camas importadas",
+      "titulo_usado": "camas importadas",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_anyob8anyob8anyo/Gemini_Generated_Image_anyob8anyob8anyo_v010.jpg"
+      ],
+      "descripcion_usada": "Le ayudamos a elegir lo que mejor se adapte a su espacio.",
+      "fecha_asignacion": "2026-12-06T20:49:45.105020",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59369693/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-06T20:53:50.138068",
+      "fecha_publicacion": "2026-12-06T20:53:50.138079"
+    },
+    {
+      "producto": "mecedor reclinable-g",
+      "titulo_usado": "butacon reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_atzko2atzko2atzk/Gemini_Generated_Image_atzko2atzko2atzk_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.105333",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "mecedor-g",
+      "titulo_usado": "butacon",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_as1k8as1k8as1k8a/Gemini_Generated_Image_as1k8as1k8as1k8a_v010.jpg"
+      ],
+      "descripcion_usada": "Si tiene alguna inquietud, estoy atento por esta vía.",
+      "fecha_asignacion": "2026-12-06T20:49:45.105650",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59369679/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-06T20:52:38.595151",
+      "fecha_publicacion": "2026-12-06T20:52:38.595161"
+    },
+    {
+      "producto": "mecedora reclinable-g",
+      "titulo_usado": "butacon",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_c48h57c48h57c48h/Gemini_Generated_Image_c48h57c48h57c48h_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.105963",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "mecedora-g",
+      "titulo_usado": "butacones reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_b5wn68b5wn68b5wn/Gemini_Generated_Image_b5wn68b5wn68b5wn_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.106278",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "mecedoras reclinables-g",
+      "titulo_usado": "butacones",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_hotx7photx7photx/Gemini_Generated_Image_hotx7photx7photx_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.106594",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "mecedoras-g",
+      "titulo_usado": "mecedor reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_jvkzb0jvkzb0jvkz/Gemini_Generated_Image_jvkzb0jvkzb0jvkz_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.106899",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "mecedores reclinables-g",
+      "titulo_usado": "mecedora reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_79vuox79vuox79vu/Gemini_Generated_Image_79vuox79vuox79vu_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.107208",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "mecedores-g",
+      "titulo_usado": "mecedoras reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_kj9spzkj9spzkj9s/Gemini_Generated_Image_kj9spzkj9spzkj9s_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.107521",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "sillon reclinable-g",
+      "titulo_usado": "mecedoras reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_natng8natng8natn/Gemini_Generated_Image_natng8natng8natn_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.107828",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "sillon-g",
+      "titulo_usado": "mecedoras",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_v5p5wtv5p5wtv5p5/Gemini_Generated_Image_v5p5wtv5p5wtv5p5_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.108137",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "sillones reclinables-g",
+      "titulo_usado": "mecedoras",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_pieanlpieanlpiea/Gemini_Generated_Image_pieanlpieanlpiea_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.108457",
+      "estado": "pendiente",
+      "url_revolico": null
+    },
+    {
+      "producto": "sillones-g",
+      "titulo_usado": "mecedores reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_nwrnlunwrnlunwrn/Gemini_Generated_Image_nwrnlunwrnlunwrn_v010.jpg"
+      ],
+      "descripcion_usada": "descripcion_base.txt",
+      "fecha_asignacion": "2026-12-06T20:49:45.108765",
+      "estado": "pendiente",
+      "url_revolico": null
     }
   ]
 }
