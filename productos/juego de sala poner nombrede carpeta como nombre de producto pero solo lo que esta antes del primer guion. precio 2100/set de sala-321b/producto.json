@@ -1,0 +1,10 @@
+{
+  "nombre": "set de sala",
+  "precio": "290",
+  "moneda": "USD",
+  "categoria": [
+    "Hogar",
+    "Muebles"
+  ],
+  "id_original": "264548"
+}

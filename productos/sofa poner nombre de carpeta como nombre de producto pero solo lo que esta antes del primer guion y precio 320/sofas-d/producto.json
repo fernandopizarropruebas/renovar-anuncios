@@ -1,0 +1,10 @@
+{
+  "nombre": "Sofas",
+  "precio": "650",
+  "moneda": "USD",
+  "categoria": [
+    "Hogar",
+    "Muebles"
+  ],
+  "id_original": "264548"
+}

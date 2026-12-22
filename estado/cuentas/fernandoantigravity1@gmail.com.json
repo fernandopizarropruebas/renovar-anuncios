@@ -436,9 +436,12 @@
       ],
       "descripcion_usada": "Se puede retirar o entregar según lo prefiera.",
       "fecha_asignacion": "2026-10-15T09:05:19.356952",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-15T09:11:06.966502"
+      "fecha_publicacion": "2026-10-15T09:11:06.966502",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:31:59.759960",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "Escaparates metalicos",
@@ -472,9 +475,12 @@
       ],
       "descripcion_usada": "Todo está bien explicado para que decida.",
       "fecha_asignacion": "2026-10-15T09:05:19.358167",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-15T09:14:53.069642"
+      "fecha_publicacion": "2026-10-15T09:14:53.069642",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:27:38.353000",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "armarios-m",
@@ -496,9 +502,12 @@
       ],
       "descripcion_usada": "Consulte sin pena, con gusto le respondo. Es un buen momento para aprovechar esta oferta.",
       "fecha_asignacion": "2026-10-15T09:05:19.358953",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-15T09:09:37.225282"
+      "fecha_publicacion": "2026-10-15T09:09:37.225282",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:34:56.889513",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "colset-m",
@@ -508,9 +517,12 @@
       ],
       "descripcion_usada": "Le doy atención rápida y efectiva. Puede coordinar entrega según le convenga.",
       "fecha_asignacion": "2026-10-15T09:05:19.359349",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-15T09:12:56.820777"
+      "fecha_publicacion": "2026-10-15T09:12:56.820777",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:34:56.884964",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "colset-metalico",
@@ -520,9 +532,12 @@
       ],
       "descripcion_usada": "Le atiendo con buena atención y rapidez.",
       "fecha_asignacion": "2026-10-15T09:05:19.359743",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-15T09:13:55.299317"
+      "fecha_publicacion": "2026-10-15T09:13:55.299317",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:36:40.558390",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "ropero-m",
@@ -544,9 +559,12 @@
       ],
       "descripcion_usada": "Con mucho gusto le muestro más fotos.",
       "fecha_asignacion": "2026-10-15T09:05:19.360508",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-15T09:15:51.414487"
+      "fecha_publicacion": "2026-10-15T09:15:51.414487",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:39:58.178676",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "roperos-m",
@@ -556,9 +574,12 @@
       ],
       "descripcion_usada": "Si quiere, le doy más fotos y detalles.",
       "fecha_asignacion": "2026-10-15T09:05:19.360904",
-      "estado": "fallido",
+      "estado": "fallido_definitivo",
       "url_revolico": null,
-      "fecha_publicacion": "2026-10-15T09:12:03.382417"
+      "fecha_publicacion": "2026-10-15T09:12:03.382417",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:37:45.340774",
+      "ultimo_error": "No se encontraron datos del producto"
     },
     {
       "producto": "roperos-metalico",
@@ -2181,6 +2202,1521 @@
       "intentos": 1,
       "fecha_ultimo_intento": "2026-12-03T00:56:44.780725",
       "fecha_publicacion": "2026-12-03T00:56:44.780736"
+    },
+    {
+      "producto": "Armario-A",
+      "titulo_usado": "Escaparate",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image (57)/1Gemini_Generated_Image (57)_v003.jpg",
+        "variantes_Gemini_Generated_Image (53)/Gemini_Generated_Image (53)_v003.jpg"
+      ],
+      "descripcion_usada": "Producto ideal para el hogar o negocio.",
+      "fecha_asignacion": "2026-12-21T07:53:17.365943",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718072/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:23:20.431622",
+      "fecha_publicacion": "2026-12-21T09:23:20.431632"
+    },
+    {
+      "producto": "Armarios-A",
+      "titulo_usado": "Escaparates",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image (55)/1Gemini_Generated_Image (55)_v003.jpg",
+        "variantes_Gemini_Generated_Image (58)/Gemini_Generated_Image (58)_v003.jpg"
+      ],
+      "descripcion_usada": "Servicio ágil sin intermediarios ni demoras. Coordinamos la entrega en el punto que usted elija.",
+      "fecha_asignacion": "2026-12-21T07:53:17.366697",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718087/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:23:51.268943",
+      "fecha_publicacion": "2026-12-21T09:23:51.268953"
+    },
+    {
+      "producto": "Closet-A",
+      "titulo_usado": "Organizadores",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image (59)/1Gemini_Generated_Image (59)_v003.jpg",
+        "variantes_Gemini_Generated_Image (56)/Gemini_Generated_Image (56)_v003.jpg"
+      ],
+      "descripcion_usada": "Servicio ágil con respuesta garantizada.",
+      "fecha_asignacion": "2026-12-21T07:53:17.367378",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716270/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:01:37.124980",
+      "fecha_publicacion": "2026-12-21T08:01:37.124990"
+    },
+    {
+      "producto": "Escaparate-A",
+      "titulo_usado": "Ropero",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image (54)/1Gemini_Generated_Image (54)_v003.jpg",
+        "variantes_Gemini_Generated_Image (61)/Gemini_Generated_Image (61)_v003.jpg"
+      ],
+      "descripcion_usada": "Si prefiere revisarlo primero, podemos conversarlo sin apuro.",
+      "fecha_asignacion": "2026-12-21T07:53:17.368090",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717068/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:42:25.325953",
+      "fecha_publicacion": "2026-12-21T08:42:25.325962"
+    },
+    {
+      "producto": "Escaparates-A",
+      "titulo_usado": "Roperos",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_03e4088ebcbcab21/1Gemini_Generated_Image_03e4088ebcbcab21_v003.jpg",
+        "variantes_Gemini_Generated_Image_6e793a04557ba149 (1)/Gemini_Generated_Image_6e793a04557ba149 (1)_v003.jpg"
+      ],
+      "descripcion_usada": "Ideal para aprovechar mejor el espacio desde el primer día.",
+      "fecha_asignacion": "2026-12-21T07:53:17.368782",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716201/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T07:55:13.311071",
+      "fecha_publicacion": "2026-12-21T07:55:13.311087"
+    },
+    {
+      "producto": "Organizador-A",
+      "titulo_usado": "Roperos",
+      "imagenes_usadas": [
+        "variantes_2Gemini_Generated_Image_60e9161f58a5bbcd/2Gemini_Generated_Image_60e9161f58a5bbcd_v003.jpg",
+        "variantes_Gemini_Generated_Image_58fa298d493d98ab/Gemini_Generated_Image_58fa298d493d98ab_v003.jpg"
+      ],
+      "descripcion_usada": "Se coordina entrega en el punto que usted elija.",
+      "fecha_asignacion": "2026-12-21T07:53:17.369482",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718108/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:24:19.652410",
+      "fecha_publicacion": "2026-12-21T09:24:19.652421"
+    },
+    {
+      "producto": "Organizadores-A",
+      "titulo_usado": "gavetero",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_149504e4b947fb99/1Gemini_Generated_Image_149504e4b947fb99_v003.jpg",
+        "variantes_Gemini_Generated_Image_8878c08c644fadaf/Gemini_Generated_Image_8878c08c644fadaf_v003.jpg"
+      ],
+      "descripcion_usada": "Listo para entregar si confirma temprano.",
+      "fecha_asignacion": "2026-12-21T07:53:17.370227",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718130/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:24:57.415658",
+      "fecha_publicacion": "2026-12-21T09:24:57.415669"
+    },
+    {
+      "producto": "Ropero-A",
+      "titulo_usado": "gaveteros",
+      "imagenes_usadas": [
+        "variantes_2Gemini_Generated_Image_c809a8ac32f11802/2Gemini_Generated_Image_c809a8ac32f11802_v003.jpg",
+        "variantes_Gemini_Generated_Image_a656fc40723db1db/Gemini_Generated_Image_a656fc40723db1db_v003.jpg"
+      ],
+      "descripcion_usada": "Si busca algo duradero, solo tiene que escribirme.",
+      "fecha_asignacion": "2026-12-21T07:53:17.370895",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718145/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:25:29.234287",
+      "fecha_publicacion": "2026-12-21T09:25:29.234299"
+    },
+    {
+      "producto": "Roperos-A",
+      "titulo_usado": "Armario",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_21e8a20826422928/Gemini_Generated_Image_21e8a20826422928_v003.jpg",
+        "variantes_Gemini_Generated_Image_2f73b66380822c2c/Gemini_Generated_Image_2f73b66380822c2c_v003.jpg"
+      ],
+      "descripcion_usada": "Se coordina entrega de manera rápida y segura.",
+      "fecha_asignacion": "2026-12-21T07:53:17.371581",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718164/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:26:00.921663",
+      "fecha_publicacion": "2026-12-21T09:26:00.921673"
+    },
+    {
+      "producto": "arbol de navidad",
+      "titulo_usado": "arbolitos de navidad",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (16)/Gemini_Generated_Image (16)_v003.jpg",
+        "variantes_Gemini_Generated_Image_5a4b4709dd9190aa/Gemini_Generated_Image_5a4b4709dd9190aa_v003.jpg",
+        "variantes_Gemini_Generated_Image_6b21e546c786ecdc/Gemini_Generated_Image_6b21e546c786ecdc_v003.jpg"
+      ],
+      "descripcion_usada": "Realizamos entregas sin demoras ni complicaciones.",
+      "fecha_asignacion": "2026-12-21T07:53:17.372592",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718181/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:26:33.253907",
+      "fecha_publicacion": "2026-12-21T09:26:33.253918"
+    },
+    {
+      "producto": "arboles de navidad",
+      "titulo_usado": "pino",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (17)/Gemini_Generated_Image (17)_v003.jpg",
+        "variantes_Gemini_Generated_Image (18)/Gemini_Generated_Image (18)_v003.jpg",
+        "variantes_Gemini_Generated_Image_9969b3fd784db450/Gemini_Generated_Image_9969b3fd784db450_v003.jpg"
+      ],
+      "descripcion_usada": "Atención amable y total seriedad en el acuerdo. Pago al momento de la entrega para mayor seguridad.",
+      "fecha_asignacion": "2026-12-21T07:53:17.373559",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718202/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:27:07.094561",
+      "fecha_publicacion": "2026-12-21T09:27:07.094572"
+    },
+    {
+      "producto": "arbolito de navidad",
+      "titulo_usado": "pinos",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_2527031653a42b1d/Gemini_Generated_Image_2527031653a42b1d_v003.jpg",
+        "variantes_Gemini_Generated_Image_395a3046e6793b23/Gemini_Generated_Image_395a3046e6793b23_v003.jpg",
+        "variantes_Gemini_Generated_Image_846713503ee89f8e/Gemini_Generated_Image_846713503ee89f8e_v003.jpg"
+      ],
+      "descripcion_usada": "Solicite información que con gusto le atiendo.",
+      "fecha_asignacion": "2026-12-21T07:53:17.374522",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717926/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:17:43.424740",
+      "fecha_publicacion": "2026-12-21T09:17:43.424750"
+    },
+    {
+      "producto": "arbolitos de navidad",
+      "titulo_usado": "pinos de navidad",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_10f52fe5a4e49e4e/Gemini_Generated_Image_10f52fe5a4e49e4e_v003.jpg",
+        "variantes_Gemini_Generated_Image_7e90117edb76ebc4/Gemini_Generated_Image_7e90117edb76ebc4_v003.jpg",
+        "variantes_Gemini_Generated_Image_8e4582283b41630e/Gemini_Generated_Image_8e4582283b41630e_v003.jpg"
+      ],
+      "descripcion_usada": "Cualquier consulta será bienvenida.",
+      "fecha_asignacion": "2026-12-21T07:53:17.375488",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717115/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:44:26.846756",
+      "fecha_publicacion": "2026-12-21T08:44:26.846766"
+    },
+    {
+      "producto": "buro-g",
+      "titulo_usado": "Escritorios",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (23)/Gemini_Generated_Image (23)_v003.jpg",
+        "variantes_Gemini_Generated_Image_1354f7c5098c84f2/Gemini_Generated_Image_1354f7c5098c84f2_v003.jpg"
+      ],
+      "descripcion_usada": "Quedan pocas unidades para entrega rápida.",
+      "fecha_asignacion": "2026-12-21T07:53:17.376180",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718216/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:27:41.793410",
+      "fecha_publicacion": "2026-12-21T09:27:41.793421"
+    },
+    {
+      "producto": "buros-g",
+      "titulo_usado": "mesa de escritorio",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (25)/Gemini_Generated_Image (25)_v003.jpg",
+        "variantes_Gemini_Generated_Image (27)/Gemini_Generated_Image (27)_v003.jpg"
+      ],
+      "descripcion_usada": "Contácteme por chat que con gusto le atiendo.",
+      "fecha_asignacion": "2026-12-21T07:53:17.376901",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718235/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:28:14.868176",
+      "fecha_publicacion": "2026-12-21T09:28:14.868189"
+    },
+    {
+      "producto": "butaca electrica masajeadora-E",
+      "titulo_usado": "butaca masajeadora",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (5)/Gemini_Generated_Image (5)_v003.jpg"
+      ],
+      "descripcion_usada": "Solicite información que atiendo rápido. Servicio ágil y transparente de principio a fin.",
+      "fecha_asignacion": "2026-12-21T07:53:17.377301",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718251/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:28:45.298752",
+      "fecha_publicacion": "2026-12-21T09:28:45.298762"
+    },
+    {
+      "producto": "butaca electrica reclinable-E",
+      "titulo_usado": "butaca reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (6)/Gemini_Generated_Image (6)_v003.jpg"
+      ],
+      "descripcion_usada": "Stock disponible si confirma temprano.",
+      "fecha_asignacion": "2026-12-21T07:53:17.377686",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718051/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:22:40.665771",
+      "fecha_publicacion": "2026-12-21T09:22:40.665785"
+    },
+    {
+      "producto": "butaca electrica-E",
+      "titulo_usado": "butaca",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (8)/Gemini_Generated_Image (8)_v003.jpg"
+      ],
+      "descripcion_usada": "Ideal para equipar su sala o terraza con un diseño práctico.",
+      "fecha_asignacion": "2026-12-21T07:53:17.378077",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718023/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:21:39.139006",
+      "fecha_publicacion": "2026-12-21T09:21:39.139016"
+    },
+    {
+      "producto": "butaca masajeadora-E",
+      "titulo_usado": "butacas electricas masajeadoras",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (7)/Gemini_Generated_Image (7)_v003.jpg"
+      ],
+      "descripcion_usada": "Avíseme si le interesa para darle todos los detalles.",
+      "fecha_asignacion": "2026-12-21T07:53:17.378478",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717836/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:14:39.253751",
+      "fecha_publicacion": "2026-12-21T09:14:39.253761"
+    },
+    {
+      "producto": "butaca mecedora-E",
+      "titulo_usado": "butacas electricas reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_3cb34b4023068ffc/Gemini_Generated_Image_3cb34b4023068ffc_v003.jpg"
+      ],
+      "descripcion_usada": "Coordinamos la entrega en el horario que prefiera. Solicite información cuando usted pueda.",
+      "fecha_asignacion": "2026-12-21T07:53:17.378865",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716221/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T07:57:21.920576",
+      "fecha_publicacion": "2026-12-21T07:57:21.920589"
+    },
+    {
+      "producto": "butaca reclinable-E",
+      "titulo_usado": "butacas electricas reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (9)/Gemini_Generated_Image (9)_v003.jpg"
+      ],
+      "descripcion_usada": "Acordamos el envío en el horario que prefiera. Mercancía pensado para durar muchos años.",
+      "fecha_asignacion": "2026-12-21T07:53:17.379255",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718262/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:29:13.847277",
+      "fecha_publicacion": "2026-12-21T09:29:13.847287"
+    },
+    {
+      "producto": "butaca-E",
+      "titulo_usado": "butacas electricas",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_1f06f00980f2c3f9/Gemini_Generated_Image_1f06f00980f2c3f9_v003.jpg"
+      ],
+      "descripcion_usada": "Trato directo pensada para que quede satisfecho.",
+      "fecha_asignacion": "2026-12-21T07:53:17.379633",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718284/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:29:49.140223",
+      "fecha_publicacion": "2026-12-21T09:29:49.140233"
+    },
+    {
+      "producto": "butacas electricas masajeadoras-E",
+      "titulo_usado": "butacas",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_026e4a0cdc345e77/Gemini_Generated_Image_026e4a0cdc345e77_v003.jpg"
+      ],
+      "descripcion_usada": "Puede solicitar más imágenes si lo desea y le respondo rápido.",
+      "fecha_asignacion": "2026-12-21T07:53:17.380018",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716207/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T07:55:48.106874",
+      "fecha_publicacion": "2026-12-21T07:55:48.106883"
+    },
+    {
+      "producto": "butacas electricas reclinables-E",
+      "titulo_usado": "butacon electrico masajeador",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_421c3338dbfb4c32 (1)/Gemini_Generated_Image_421c3338dbfb4c32 (1)_v003.jpg"
+      ],
+      "descripcion_usada": "Atención amable con respuesta garantizada.",
+      "fecha_asignacion": "2026-12-21T07:53:17.380407",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717455/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:57:26.874202",
+      "fecha_publicacion": "2026-12-21T08:57:26.874212"
+    },
+    {
+      "producto": "butacas electricas-E",
+      "titulo_usado": "butacon electrico masajeador",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_a99bded7155cb225/Gemini_Generated_Image_a99bded7155cb225_v003.jpg"
+      ],
+      "descripcion_usada": "Hábleme por este medio que con gusto le atiendo. Puede consultar el costo de envío a su zona y le respondo rápido.",
+      "fecha_asignacion": "2026-12-21T07:53:17.380792",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718306/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:30:20.112994",
+      "fecha_publicacion": "2026-12-21T09:30:20.113004"
+    },
+    {
+      "producto": "butacas reclinables-E",
+      "titulo_usado": "butacon electrico reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_a63757e9fc77000f/Gemini_Generated_Image_a63757e9fc77000f_v003.jpg"
+      ],
+      "descripcion_usada": "Acordamos el envío en el punto que usted elija.",
+      "fecha_asignacion": "2026-12-21T07:53:17.381185",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718317/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:30:49.660025",
+      "fecha_publicacion": "2026-12-21T09:30:49.660035"
+    },
+    {
+      "producto": "butacas-E",
+      "titulo_usado": "butacon reclinable masajeador",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_e2faeb3fa17e90d3/Gemini_Generated_Image_e2faeb3fa17e90d3_v003.jpg"
+      ],
+      "descripcion_usada": "Acordamos el envío según su disponibilidad.",
+      "fecha_asignacion": "2026-12-21T07:53:17.381563",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716556/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:18:04.717317",
+      "fecha_publicacion": "2026-12-21T08:18:04.717327"
+    },
+    {
+      "producto": "butacon electrico masajeador-E",
+      "titulo_usado": "butacon reclinable masajeador",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_f92fce0bc641e836/Gemini_Generated_Image_f92fce0bc641e836_v003.jpg"
+      ],
+      "descripcion_usada": "Ideal para equipar su sala o terraza y muy buena resistencia.",
+      "fecha_asignacion": "2026-12-21T07:53:17.381939",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718328/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:31:20.457025",
+      "fecha_publicacion": "2026-12-21T09:31:20.457041"
+    },
+    {
+      "producto": "butacon electrico reclinable-E",
+      "titulo_usado": "butacon reclinable mecedor",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (10)/Gemini_Generated_Image (10)_v003.jpg"
+      ],
+      "descripcion_usada": "Comuníquese conmigo y le respondo al momento.",
+      "fecha_asignacion": "2026-12-21T07:53:17.382324",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718342/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:31:53.075000",
+      "fecha_publicacion": "2026-12-21T09:31:53.075011"
+    },
+    {
+      "producto": "butacon electrico-E",
+      "titulo_usado": "butacon reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_6c95931d50940bd1/Gemini_Generated_Image_6c95931d50940bd1_v003.jpg"
+      ],
+      "descripcion_usada": "Disponible hoy mismo en La Habana.",
+      "fecha_asignacion": "2026-12-21T07:53:17.382698",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718365/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:32:25.905006",
+      "fecha_publicacion": "2026-12-21T09:32:25.905017"
+    },
+    {
+      "producto": "butacon reclinable masajeador-E",
+      "titulo_usado": "butacon",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_6e4b22a177d3e50a/Gemini_Generated_Image_6e4b22a177d3e50a_v003.jpg"
+      ],
+      "descripcion_usada": "Compra confiable y total seriedad en el acuerdo.",
+      "fecha_asignacion": "2026-12-21T07:53:17.383082",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718377/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:32:57.144103",
+      "fecha_publicacion": "2026-12-21T09:32:57.144114"
+    },
+    {
+      "producto": "butacon reclinable mecedor-E",
+      "titulo_usado": "butacones electricos masajeadores",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_5d678ce7f355f2b5/Gemini_Generated_Image_5d678ce7f355f2b5_v003.jpg"
+      ],
+      "descripcion_usada": "Comuníquese conmigo que atiendo rápido. Quedan pocas unidades para coordinar de inmediato.",
+      "fecha_asignacion": "2026-12-21T07:53:17.383465",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718393/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:33:31.094100",
+      "fecha_publicacion": "2026-12-21T09:33:31.094112"
+    },
+    {
+      "producto": "butacon reclinable-E",
+      "titulo_usado": "butacones electricos reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_421c3338dbfb4c32/Gemini_Generated_Image_421c3338dbfb4c32_v003.jpg"
+      ],
+      "descripcion_usada": "Ejemplar listo para usar desde el primer momento.",
+      "fecha_asignacion": "2026-12-21T07:53:17.383837",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718407/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:34:04.300927",
+      "fecha_publicacion": "2026-12-21T09:34:04.300938"
+    },
+    {
+      "producto": "butacon-E",
+      "titulo_usado": "butacones reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_de7784559b14450c/Gemini_Generated_Image_de7784559b14450c_v003.jpg"
+      ],
+      "descripcion_usada": "Déjeme su mensaje para enviarle más información.",
+      "fecha_asignacion": "2026-12-21T07:53:17.384226",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717909/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:17:10.923959",
+      "fecha_publicacion": "2026-12-21T09:17:10.923976"
+    },
+    {
+      "producto": "butacones electricos masajeadores-E",
+      "titulo_usado": "butacones reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_f0c16aad6eb36793/Gemini_Generated_Image_f0c16aad6eb36793_v003.jpg"
+      ],
+      "descripcion_usada": "Mercancía ideal para el hogar o negocio.",
+      "fecha_asignacion": "2026-12-21T07:53:17.384604",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718429/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:34:36.540830",
+      "fecha_publicacion": "2026-12-21T09:34:36.540840"
+    },
+    {
+      "producto": "butacones electricos reclinables-E",
+      "titulo_usado": "butacones",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_6b51c16d8338e6c8/Gemini_Generated_Image_6b51c16d8338e6c8_v003.jpg"
+      ],
+      "descripcion_usada": "Quedan pocas unidades con atención todo el día.",
+      "fecha_asignacion": "2026-12-21T07:53:17.384981",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718441/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:35:07.125719",
+      "fecha_publicacion": "2026-12-21T09:35:07.125730"
+    },
+    {
+      "producto": "butacones electricos-E",
+      "titulo_usado": "mecedor reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_0f44ccd956ba6553/Gemini_Generated_Image_0f44ccd956ba6553_v003.jpg"
+      ],
+      "descripcion_usada": "Déjeme su mensaje para resolver cualquier duda.",
+      "fecha_asignacion": "2026-12-21T07:53:17.385367",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718458/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:35:44.215293",
+      "fecha_publicacion": "2026-12-21T09:35:44.215302"
+    },
+    {
+      "producto": "butacones reclinables-E",
+      "titulo_usado": "mecedora reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_45a3ebdd0aea763f/Gemini_Generated_Image_45a3ebdd0aea763f_v003.jpg"
+      ],
+      "descripcion_usada": "Artículo de muy buena terminación y resistencia.",
+      "fecha_asignacion": "2026-12-21T07:53:17.385742",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716578/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:19:12.908922",
+      "fecha_publicacion": "2026-12-21T08:19:12.908937"
+    },
+    {
+      "producto": "butacones-E",
+      "titulo_usado": "mecedora",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_a63757e9fc77000f (1)/Gemini_Generated_Image_a63757e9fc77000f (1)_v003.jpg"
+      ],
+      "descripcion_usada": "Compra confiable para su mayor comodidad. Si tiene alguna inquietud, podemos conversarlo sin apuro.",
+      "fecha_asignacion": "2026-12-21T07:53:17.386124",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717720/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:09:17.200987",
+      "fecha_publicacion": "2026-12-21T09:09:17.200997"
+    },
+    {
+      "producto": "chimenea",
+      "titulo_usado": "mesa de tv",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (20)/Gemini_Generated_Image (20)_v003.jpg"
+      ],
+      "descripcion_usada": "Si necesita ver más fotos, solo tiene que escribirme.",
+      "fecha_asignacion": "2026-12-21T07:53:17.386546",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716230/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T07:58:21.434932",
+      "fecha_publicacion": "2026-12-21T07:58:21.434942"
+    },
+    {
+      "producto": "chimenea electrica",
+      "titulo_usado": "mesas de tv",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_77d41208590f2a3d/Gemini_Generated_Image_77d41208590f2a3d_v003.jpg"
+      ],
+      "descripcion_usada": "Gestión rápida y transparente de principio a fin.",
+      "fecha_asignacion": "2026-12-21T07:53:17.386920",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717223/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:47:55.888656",
+      "fecha_publicacion": "2026-12-21T08:47:55.888666"
+    },
+    {
+      "producto": "chimeneas",
+      "titulo_usado": "mueble",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (21)/Gemini_Generated_Image (21)_v003.jpg"
+      ],
+      "descripcion_usada": "Ejemplar ideal para el hogar o negocio.",
+      "fecha_asignacion": "2026-12-21T07:53:17.387301",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716213/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T07:56:17.820189",
+      "fecha_publicacion": "2026-12-21T07:56:17.820201"
+    },
+    {
+      "producto": "chimeneas electricas",
+      "titulo_usado": "mueble",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (22)/Gemini_Generated_Image (22)_v003.jpg"
+      ],
+      "descripcion_usada": "Si necesita ver más fotos, con mucho gusto le ayudo.",
+      "fecha_asignacion": "2026-12-21T07:53:17.387668",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718468/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:36:18.450751",
+      "fecha_publicacion": "2026-12-21T09:36:18.450761"
+    },
+    {
+      "producto": "comoda-A",
+      "titulo_usado": "coquetas",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image (34)/1Gemini_Generated_Image (34)_v003.jpg",
+        "variantes_Gemini_Generated_Image (39)/Gemini_Generated_Image (39)_v003.jpg",
+        "variantes_Gemini_Generated_Image (50)/Gemini_Generated_Image (50)_v003.jpg",
+        "variantes_Gemini_Generated_Image_8f35024781fc73ca/Gemini_Generated_Image_8f35024781fc73ca_v003.jpg"
+      ],
+      "descripcion_usada": "Si tiene alguna inquietud, me avisa por mensaje privado.",
+      "fecha_asignacion": "2026-12-21T07:53:17.388864",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718490/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:36:54.987074",
+      "fecha_publicacion": "2026-12-21T09:36:54.987084"
+    },
+    {
+      "producto": "comodas-A",
+      "titulo_usado": "mesas de maquillaje",
+      "imagenes_usadas": [
+        "variantes_2Gemini_Generated_Image (47)/2Gemini_Generated_Image (47)_v003.jpg",
+        "variantes_Gemini_Generated_Image (33)/Gemini_Generated_Image (33)_v003.jpg",
+        "variantes_Gemini_Generated_Image (49)/Gemini_Generated_Image (49)_v003.jpg",
+        "variantes_Gemini_Generated_Image_b24735cc6f5d98b8/Gemini_Generated_Image_b24735cc6f5d98b8_v003.jpg"
+      ],
+      "descripcion_usada": "Si le interesa el artículo, le respondo en minutos. Si busca algo duradero, podemos conversarlo sin apuro.",
+      "fecha_asignacion": "2026-12-21T07:53:17.390073",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716294/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:02:47.375033",
+      "fecha_publicacion": "2026-12-21T08:02:47.375043"
+    },
+    {
+      "producto": "coqueta-A",
+      "titulo_usado": "tocador",
+      "imagenes_usadas": [
+        "variantes_3Gemini_Generated_Image_9e24403d6663b131/3Gemini_Generated_Image_9e24403d6663b131_v003.jpg",
+        "variantes_Gemini_Generated_Image (32)/Gemini_Generated_Image (32)_v003.jpg",
+        "variantes_Gemini_Generated_Image (46)/Gemini_Generated_Image (46)_v003.jpg",
+        "variantes_Gemini_Generated_Image_a7dc86d43a4c3cdc/Gemini_Generated_Image_a7dc86d43a4c3cdc_v003.jpg"
+      ],
+      "descripcion_usada": "Venta seria y precios acordes al mercado.",
+      "fecha_asignacion": "2026-12-21T07:53:17.391267",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717868/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:15:45.642631",
+      "fecha_publicacion": "2026-12-21T09:15:45.642640"
+    },
+    {
+      "producto": "coquetas-A",
+      "titulo_usado": "tocador",
+      "imagenes_usadas": [
+        "variantes_4Gemini_Generated_Image_03964c946ef5210c/4Gemini_Generated_Image_03964c946ef5210c_v003.jpg",
+        "variantes_Gemini_Generated_Image (35)/Gemini_Generated_Image (35)_v003.jpg",
+        "variantes_Gemini_Generated_Image (45)/Gemini_Generated_Image (45)_v003.jpg",
+        "variantes_Gemini_Generated_Image (51)/Gemini_Generated_Image (51)_v003.jpg"
+      ],
+      "descripcion_usada": "Entregamos a domicilio en toda la ciudad.",
+      "fecha_asignacion": "2026-12-21T07:53:17.392466",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718508/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:37:32.564110",
+      "fecha_publicacion": "2026-12-21T09:37:32.564123"
+    },
+    {
+      "producto": "escritorio gamer-MG",
+      "titulo_usado": "mesa de oficina gamer",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_a5c43b899e9e4ed0/Gemini_Generated_Image_a5c43b899e9e4ed0_v003.jpg"
+      ],
+      "descripcion_usada": "Coordinamos la entrega sin demoras ni complicaciones.",
+      "fecha_asignacion": "2026-12-21T07:53:17.392843",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718524/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:38:07.203040",
+      "fecha_publicacion": "2026-12-21T09:38:07.203051"
+    },
+    {
+      "producto": "escritorios gamer-MG",
+      "titulo_usado": "mesa de pc gamer",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (27)/Gemini_Generated_Image (27)_v003.jpg"
+      ],
+      "descripcion_usada": "Consúlteme por aquí cuando usted pueda. Ejemplar revisado antes de salir a entrega.",
+      "fecha_asignacion": "2026-12-21T07:53:17.393235",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718536/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:38:43.128083",
+      "fecha_publicacion": "2026-12-21T09:38:43.128093"
+    },
+    {
+      "producto": "gavetero-A",
+      "titulo_usado": "Armarios",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_6e793a04557ba149/1Gemini_Generated_Image_6e793a04557ba149_v003.jpg",
+        "variantes_Gemini_Generated_Image_7f6bf8172745efcb/Gemini_Generated_Image_7f6bf8172745efcb_v003.jpg"
+      ],
+      "descripcion_usada": "Modelo listo para usar desde el primer momento. Ideal para disfrutar con total confort desde el primer día.",
+      "fecha_asignacion": "2026-12-21T07:53:17.393883",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718550/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T09:39:16.596704",
+      "fecha_publicacion": "2026-12-21T09:39:16.596715"
+    },
+    {
+      "producto": "gaveteros-A",
+      "titulo_usado": "Closet",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_8a39b6716142f2b4/1Gemini_Generated_Image_8a39b6716142f2b4_v003.jpg",
+        "variantes_Gemini_Generated_Image_8c36b299d8968b78/Gemini_Generated_Image_8c36b299d8968b78_v003.jpg"
+      ],
+      "descripcion_usada": "Si piensa renovar un espacio, pregúnteme por la mensajería y dejamos todo bien acordado.",
+      "fecha_asignacion": "2026-12-21T07:53:17.394544",
+      "estado": "fallido_definitivo",
+      "url_revolico": null,
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:27:33.350898",
+      "ultimo_error": "Fallo de confirmación o timeout"
+    },
+    {
+      "producto": "mecedor reclinable-E",
+      "titulo_usado": "mecedoras reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_9ed51d6a047614db/Gemini_Generated_Image_9ed51d6a047614db_v003.jpg"
+      ],
+      "descripcion_usada": "Compra directa sin intermediarios. Le confirmo todo apenas vea su mensaje.",
+      "fecha_asignacion": "2026-12-21T07:53:17.394921",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727700/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:35:59.660283",
+      "fecha_publicacion": "2026-12-21T14:35:59.660292"
+    },
+    {
+      "producto": "mecedor-E",
+      "titulo_usado": "mecedoras",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_9e0959af251c30dc/Gemini_Generated_Image_9e0959af251c30dc_v003.jpg"
+      ],
+      "descripcion_usada": "Podemos entregar en toda la ciudad.",
+      "fecha_asignacion": "2026-12-21T07:53:17.395315",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717830/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:14:08.083023",
+      "fecha_publicacion": "2026-12-21T09:14:08.083034"
+    },
+    {
+      "producto": "mecedora reclinable-E",
+      "titulo_usado": "mecedores reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_895ad2cf1dfeec14/Gemini_Generated_Image_895ad2cf1dfeec14_v003.jpg"
+      ],
+      "descripcion_usada": "Si necesita asesoría, le respondo en minutos.",
+      "fecha_asignacion": "2026-12-21T07:53:17.395761",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716226/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T07:57:53.512097",
+      "fecha_publicacion": "2026-12-21T07:57:53.512109"
+    },
+    {
+      "producto": "mecedora-E",
+      "titulo_usado": "mecedores",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_25b4791d9a8955c5/Gemini_Generated_Image_25b4791d9a8955c5_v003.jpg"
+      ],
+      "descripcion_usada": "Un artículo cómodo y versátil recomendado para invertir con cabeza en algo duradero.",
+      "fecha_asignacion": "2026-12-21T07:53:17.396182",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727567/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:30:47.375856",
+      "fecha_publicacion": "2026-12-21T14:30:47.375868"
+    },
+    {
+      "producto": "mecedoras reclinables-E",
+      "titulo_usado": "sillon reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_6643d0117f6bcd47/Gemini_Generated_Image_6643d0117f6bcd47_v003.jpg"
+      ],
+      "descripcion_usada": "Podemos entregar sin demoras ni complicaciones.",
+      "fecha_asignacion": "2026-12-21T07:53:17.396628",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716217/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T07:56:49.755964",
+      "fecha_publicacion": "2026-12-21T07:56:49.755974"
+    },
+    {
+      "producto": "mecedoras-E",
+      "titulo_usado": "sillon",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_48d0db3b9335b5d6/Gemini_Generated_Image_48d0db3b9335b5d6_v003.jpg"
+      ],
+      "descripcion_usada": "Si busca practicidad, hábleme directo por mensaje y revisamos si tenemos existencia.",
+      "fecha_asignacion": "2026-12-21T07:53:17.397005",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727511/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:29:08.799730",
+      "fecha_publicacion": "2026-12-21T14:29:08.799742"
+    },
+    {
+      "producto": "mecedores reclinables-E",
+      "titulo_usado": "sillones reclinables",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_eb710d03bbe9f793/Gemini_Generated_Image_eb710d03bbe9f793_v003.jpg"
+      ],
+      "descripcion_usada": "Garantizamos rapidez al responder y trato sin presiones para su mayor comodidad.",
+      "fecha_asignacion": "2026-12-21T07:53:17.397400",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727870/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:42:37.393507",
+      "fecha_publicacion": "2026-12-21T14:42:37.393516"
+    },
+    {
+      "producto": "mecedores-E",
+      "titulo_usado": "sillones",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_d0a366afc35a893a/Gemini_Generated_Image_d0a366afc35a893a_v003.jpg"
+      ],
+      "descripcion_usada": "Comunicación clara desde el inicio. Cuénteme qué necesita y le oriento.",
+      "fecha_asignacion": "2026-12-21T07:53:17.397822",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727828/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:40:58.552525",
+      "fecha_publicacion": "2026-12-21T14:40:58.552535"
+    },
+    {
+      "producto": "mesa de domino",
+      "titulo_usado": "mesas de domino",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (9)/Gemini_Generated_Image (9)_v003.jpg"
+      ],
+      "descripcion_usada": "Solicite información para darle todos los detalles.",
+      "fecha_asignacion": "2026-12-21T07:53:17.398213",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716262/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:01:08.136702",
+      "fecha_publicacion": "2026-12-21T08:01:08.136713"
+    },
+    {
+      "producto": "mesa de escritorio gamer-MG",
+      "titulo_usado": "mesas de escritorio gamer",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (29)/Gemini_Generated_Image (29)_v003.jpg"
+      ],
+      "descripcion_usada": "Listo para entregar para quienes decidan hoy.",
+      "fecha_asignacion": "2026-12-21T07:53:17.398654",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59718034/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:22:11.948540",
+      "fecha_publicacion": "2026-12-21T09:22:11.948550"
+    },
+    {
+      "producto": "mesa de maquillaje-A",
+      "titulo_usado": "vanity",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image (36)/1Gemini_Generated_Image (36)_v003.jpg",
+        "variantes_Gemini_Generated_Image_1410cbfc13ab1e81/Gemini_Generated_Image_1410cbfc13ab1e81_v003.jpg",
+        "variantes_Gemini_Generated_Image_1c5e76ab261a755c/Gemini_Generated_Image_1c5e76ab261a755c_v003.jpg",
+        "variantes_Gemini_Generated_Image_e02d13c0aa914c3d (1)/Gemini_Generated_Image_e02d13c0aa914c3d (1)_v003.jpg"
+      ],
+      "descripcion_usada": "Puede coordinar la entrega para hoy y le respondo rápido. Atención amable sin intermediarios ni demoras.",
+      "fecha_asignacion": "2026-12-21T07:53:17.399880",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716242/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T07:59:25.731112",
+      "fecha_publicacion": "2026-12-21T07:59:25.731123"
+    },
+    {
+      "producto": "mesa de oficina gamer-MG",
+      "titulo_usado": "mesas de oficina gamer",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_4f917082622f7017/Gemini_Generated_Image_4f917082622f7017_v003.jpg"
+      ],
+      "descripcion_usada": "Aproveche esta oferta por tiempo limitado. Hábleme por este medio para resolver cualquier duda.",
+      "fecha_asignacion": "2026-12-21T07:53:17.400266",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716533/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:16:57.737936",
+      "fecha_publicacion": "2026-12-21T08:16:57.737946"
+    },
+    {
+      "producto": "mesa de pc gamer-MG",
+      "titulo_usado": "mesas de pc gamer",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_9ba90ce838aed50f/Gemini_Generated_Image_9ba90ce838aed50f_v003.jpg"
+      ],
+      "descripcion_usada": "Conviene preguntar disponibilidad porque no siempre queda por mucho tiempo.",
+      "fecha_asignacion": "2026-12-21T07:53:17.400638",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727792/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:39:17.988390",
+      "fecha_publicacion": "2026-12-21T14:39:17.988401"
+    },
+    {
+      "producto": "mesa de tv",
+      "titulo_usado": "mueble importado",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (24)/Gemini_Generated_Image (24)_v003.jpg"
+      ],
+      "descripcion_usada": "Pregunte hoy mismo y le confirmo si podemos separárselo.",
+      "fecha_asignacion": "2026-12-21T07:53:17.401006",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727776/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:38:46.014506",
+      "fecha_publicacion": "2026-12-21T14:38:46.014515"
+    },
+    {
+      "producto": "mesa gamer-MG",
+      "titulo_usado": "mesas gamer",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_d34306872f46c9df/Gemini_Generated_Image_d34306872f46c9df_v003.jpg"
+      ],
+      "descripcion_usada": "Una pieza bien presentada concebida para facilitar la rutina diaria en casa. Atención ágil durante todo el día. Consulte disponibilidad antes de decidir.",
+      "fecha_asignacion": "2026-12-21T07:53:17.401388",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727732/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:37:05.876043",
+      "fecha_publicacion": "2026-12-21T14:37:05.876055"
+    },
+    {
+      "producto": "mesas de domino",
+      "titulo_usado": "mesa de domino",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_5957b47587497fe4/Gemini_Generated_Image_5957b47587497fe4_v003.jpg"
+      ],
+      "descripcion_usada": "Artículo con gran aceptación entre los clientes. Si desea confirmar medidas, le brindo todos los datos.",
+      "fecha_asignacion": "2026-12-21T07:53:17.401763",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716255/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:00:34.463045",
+      "fecha_publicacion": "2026-12-21T08:00:34.463064"
+    },
+    {
+      "producto": "mesas de escritorio gamer-MG",
+      "titulo_usado": "escritorio gamer",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_9a0a6c6c13efcc5a/Gemini_Generated_Image_9a0a6c6c13efcc5a_v003.jpg"
+      ],
+      "descripcion_usada": "Si está comparando opciones, escríbame al privado para darle atención personalizada.",
+      "fecha_asignacion": "2026-12-21T07:53:17.402148",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727813/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:40:23.711205",
+      "fecha_publicacion": "2026-12-21T14:40:23.711216"
+    },
+    {
+      "producto": "mesas de maquillaje-A",
+      "titulo_usado": "vanitys",
+      "imagenes_usadas": [
+        "variantes_2Gemini_Generated_Image (48)/2Gemini_Generated_Image (48)_v003.jpg",
+        "variantes_Gemini_Generated_Image (37)/Gemini_Generated_Image (37)_v003.jpg",
+        "variantes_Gemini_Generated_Image_2dcf3a48c3048a5d/Gemini_Generated_Image_2dcf3a48c3048a5d_v003.jpg",
+        "variantes_Gemini_Generated_Image_4377c871ea74dcc6/Gemini_Generated_Image_4377c871ea74dcc6_v003.jpg"
+      ],
+      "descripcion_usada": "Pídame fotos desde otro ángulo para darle respuesta al instante.",
+      "fecha_asignacion": "2026-12-21T07:53:17.403351",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727748/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:37:38.523314",
+      "fecha_publicacion": "2026-12-21T14:37:38.523329"
+    },
+    {
+      "producto": "mesas de oficina gamer-MG",
+      "titulo_usado": "escritorios gamer",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (26)/Gemini_Generated_Image (26)_v003.jpg"
+      ],
+      "descripcion_usada": "Avíseme qué horario prefiere y con gusto le ayudo enseguida.",
+      "fecha_asignacion": "2026-12-21T07:53:17.403720",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727687/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:35:25.376536",
+      "fecha_publicacion": "2026-12-21T14:35:25.376546"
+    },
+    {
+      "producto": "mesas de pc gamer-MG",
+      "titulo_usado": "mesa de escritorio gamer",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (28)/Gemini_Generated_Image (28)_v003.jpg"
+      ],
+      "descripcion_usada": "Puede pedirme más detalles por chat sin compromiso.",
+      "fecha_asignacion": "2026-12-21T07:53:17.404098",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717774/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:11:41.566730",
+      "fecha_publicacion": "2026-12-21T09:11:41.566740"
+    },
+    {
+      "producto": "mesas de tv",
+      "titulo_usado": "muebles",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (25)/Gemini_Generated_Image (25)_v003.jpg"
+      ],
+      "descripcion_usada": "Gestión rápida y total seriedad en el acuerdo. Puede apartarlo con un simple mensaje y le respondo rápido.",
+      "fecha_asignacion": "2026-12-21T07:53:17.404468",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716604/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:20:20.318835",
+      "fecha_publicacion": "2026-12-21T08:20:20.318846"
+    },
+    {
+      "producto": "mesas gamer-MG",
+      "titulo_usado": "mesa de oficina gamer",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (30)/Gemini_Generated_Image (30)_v003.jpg"
+      ],
+      "descripcion_usada": "Cuando guste, consulte existencia actual así compra con total tranquilidad.",
+      "fecha_asignacion": "2026-12-21T07:53:17.404881",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727582/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:31:19.804554",
+      "fecha_publicacion": "2026-12-21T14:31:19.804564"
+    },
+    {
+      "producto": "mueble de tv",
+      "titulo_usado": "muebles importados",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_0e2b4aa68aee7892/Gemini_Generated_Image_0e2b4aa68aee7892_v003.jpg"
+      ],
+      "descripcion_usada": "Podemos entregar en el punto que usted elija.",
+      "fecha_asignacion": "2026-12-21T07:53:17.405279",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717991/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:20:37.100110",
+      "fecha_publicacion": "2026-12-21T09:20:37.100120"
+    },
+    {
+      "producto": "mueble importado",
+      "titulo_usado": "multimueble de tv",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_4b4ae124ea8db104/Gemini_Generated_Image_4b4ae124ea8db104_v003.jpg"
+      ],
+      "descripcion_usada": "Trabajamos con trato respetuoso y coordinación puntual en cada consulta.",
+      "fecha_asignacion": "2026-12-21T07:53:17.405661",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727762/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:38:10.969615",
+      "fecha_publicacion": "2026-12-21T14:38:10.969626"
+    },
+    {
+      "producto": "muebles de tv",
+      "titulo_usado": "chimenea",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_87c6d4d33f8ab3a9/Gemini_Generated_Image_87c6d4d33f8ab3a9_v003.jpg"
+      ],
+      "descripcion_usada": "La ventaja de este artículo es que aporta orden y comodidad al instante.",
+      "fecha_asignacion": "2026-12-21T07:53:17.406039",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727550/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:30:15.678599",
+      "fecha_publicacion": "2026-12-21T14:30:15.678610"
+    },
+    {
+      "producto": "muebles importados",
+      "titulo_usado": "chimenea electrica",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_0b222298ef5b34e6/Gemini_Generated_Image_0b222298ef5b34e6_v003.jpg"
+      ],
+      "descripcion_usada": "Pregunte por existencia del día y con gusto le ayudo enseguida. Un precio bien ajustado considerando la calidad del acabado.",
+      "fecha_asignacion": "2026-12-21T07:53:17.406481",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727607/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:32:25.511323",
+      "fecha_publicacion": "2026-12-21T14:32:25.511334"
+    },
+    {
+      "producto": "multimueble de tv",
+      "titulo_usado": "chimeneas",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_dfb5d90157d4b6e1/Gemini_Generated_Image_dfb5d90157d4b6e1_v003.jpg"
+      ],
+      "descripcion_usada": "Producto revisado y listo para entregar. Podemos ajustar el encuentro a su tiempo.",
+      "fecha_asignacion": "2026-12-21T07:53:17.406856",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727535/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:29:42.104549",
+      "fecha_publicacion": "2026-12-21T14:29:42.104560"
+    },
+    {
+      "producto": "multimuebles de tv",
+      "titulo_usado": "chimeneas electricas",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (23)/Gemini_Generated_Image (23)_v003.jpg"
+      ],
+      "descripcion_usada": "También tenemos más artículos disponibles. Tíreme un mensaje y le contesto pronto.",
+      "fecha_asignacion": "2026-12-21T07:53:17.407238",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727837/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:41:29.325378",
+      "fecha_publicacion": "2026-12-21T14:41:29.325386"
+    },
+    {
+      "producto": "pino",
+      "titulo_usado": "arbol de navidad",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_229223d8e4be0dbf/Gemini_Generated_Image_229223d8e4be0dbf_v003.jpg",
+        "variantes_Gemini_Generated_Image_c885e19a14105e37/Gemini_Generated_Image_c885e19a14105e37_v003.jpg",
+        "variantes_Gemini_Generated_Image_cdea83149d28f3f9/Gemini_Generated_Image_cdea83149d28f3f9_v003.jpg"
+      ],
+      "descripcion_usada": "Atención ágil durante todo el día. Escríbame y cuadramos el horario. Muchos clientes lo eligen porque resuelve una necesidad real sin gastar demasiado.",
+      "fecha_asignacion": "2026-12-21T07:53:17.408176",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727659/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:34:07.744339",
+      "fecha_publicacion": "2026-12-21T14:34:07.744350"
+    },
+    {
+      "producto": "pino de navidad",
+      "titulo_usado": "arboles de navidad",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (19)/Gemini_Generated_Image (19)_v003.jpg",
+        "variantes_Gemini_Generated_Image (21)/Gemini_Generated_Image (21)_v003.jpg",
+        "variantes_Gemini_Generated_Image_7fdb9e0d00a7ddce/Gemini_Generated_Image_7fdb9e0d00a7ddce_v003.jpg"
+      ],
+      "descripcion_usada": "Para mayor facilidad, hábleme directo por mensaje y lo organizamos sin complicaciones. Si está comparando opciones, coordine el horario conmigo para darle atención personalizada.",
+      "fecha_asignacion": "2026-12-21T07:53:17.409097",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727478/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:28:08.523630",
+      "fecha_publicacion": "2026-12-21T14:28:08.523641"
+    },
+    {
+      "producto": "pinos",
+      "titulo_usado": "arbolito de navidad",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image (20)/Gemini_Generated_Image (20)_v003.jpg",
+        "variantes_Gemini_Generated_Image (22)/Gemini_Generated_Image (22)_v003.jpg",
+        "variantes_Gemini_Generated_Image_59c8b59bed2067d6/Gemini_Generated_Image_59c8b59bed2067d6_v003.jpg"
+      ],
+      "descripcion_usada": "Con mucho gusto atiendo cualquier mensaje que me envíe.",
+      "fecha_asignacion": "2026-12-21T07:53:17.410021",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727591/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:31:50.289626",
+      "fecha_publicacion": "2026-12-21T14:31:50.289637"
+    },
+    {
+      "producto": "pinos de navidad",
+      "titulo_usado": "arbolitos de navidad",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_bbfde4ec2df1df08/Gemini_Generated_Image_bbfde4ec2df1df08_v003.jpg",
+        "variantes_Gemini_Generated_Image_d583a11bf30c786c/Gemini_Generated_Image_d583a11bf30c786c_v003.jpg",
+        "variantes_Gemini_Generated_Image_ebef2ab49a170ebe/Gemini_Generated_Image_ebef2ab49a170ebe_v003.jpg"
+      ],
+      "descripcion_usada": "Entregamos a domicilio hasta la puerta de su casa.",
+      "fecha_asignacion": "2026-12-21T07:53:17.410954",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716302/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:03:24.493946",
+      "fecha_publicacion": "2026-12-21T08:03:24.493957"
+    },
+    {
+      "producto": "silla de oficina",
+      "titulo_usado": "Sillas ergonomicas",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image (11)/1Gemini_Generated_Image (11)_v003.jpg",
+        "variantes_Gemini_Generated_Image_7df030242726c56b/Gemini_Generated_Image_7df030242726c56b_v003.jpg"
+      ],
+      "descripcion_usada": "Respondo exactamente lo que necesita saber sin hacerle perder tiempo.",
+      "fecha_asignacion": "2026-12-21T07:53:17.411625",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727805/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:39:49.862340",
+      "fecha_publicacion": "2026-12-21T14:39:49.862352"
+    },
+    {
+      "producto": "silla ergonomica",
+      "titulo_usado": "Sillas gamer",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image (12)/1Gemini_Generated_Image (12)_v003.jpg",
+        "variantes_Gemini_Generated_Image (16)/Gemini_Generated_Image (16)_v003.jpg"
+      ],
+      "descripcion_usada": "Puede pedirme más detalles por chat por esta misma vía.",
+      "fecha_asignacion": "2026-12-21T07:53:17.412280",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717313/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:51:45.181155",
+      "fecha_publicacion": "2026-12-21T08:51:45.181167"
+    },
+    {
+      "producto": "silla gamer",
+      "titulo_usado": "Silla de oficina",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image (17)/1Gemini_Generated_Image (17)_v003.jpg",
+        "variantes_Gemini_Generated_Image (15)/Gemini_Generated_Image (15)_v003.jpg"
+      ],
+      "descripcion_usada": "Listo para entregar en La Habana.",
+      "fecha_asignacion": "2026-12-21T07:53:17.412919",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716717/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:27:05.404212",
+      "fecha_publicacion": "2026-12-21T08:27:05.404223"
+    },
+    {
+      "producto": "sillas de oficina",
+      "titulo_usado": "Silla ergonomica",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image (19)/1Gemini_Generated_Image (19)_v003.jpg",
+        "variantes_Gemini_Generated_Image (13)/Gemini_Generated_Image (13)_v003.jpg"
+      ],
+      "descripcion_usada": "Si quiere despejar dudas antes de comprar, mándeme un texto.",
+      "fecha_asignacion": "2026-12-21T07:53:17.413574",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727721/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:36:32.459074",
+      "fecha_publicacion": "2026-12-21T14:36:32.459085"
+    },
+    {
+      "producto": "sillas ergonomicas",
+      "titulo_usado": "Silla gamer",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image (18)/1Gemini_Generated_Image (18)_v003.jpg",
+        "variantes_Gemini_Generated_Image (14)/Gemini_Generated_Image (14)_v003.jpg"
+      ],
+      "descripcion_usada": "Stock disponible para entrega rápida.",
+      "fecha_asignacion": "2026-12-21T07:53:17.414217",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716249/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T07:59:58.934948",
+      "fecha_publicacion": "2026-12-21T07:59:58.934957"
+    },
+    {
+      "producto": "sillas gamer",
+      "titulo_usado": "Sillas de oficina",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_7efb57f4ac84f937/1Gemini_Generated_Image_7efb57f4ac84f937_v003.jpg",
+        "variantes_Gemini_Generated_Image_5b42411f3cdee9b6/Gemini_Generated_Image_5b42411f3cdee9b6_v003.jpg"
+      ],
+      "descripcion_usada": "Si busca algo duradero, me avisa por mensaje privado.",
+      "fecha_asignacion": "2026-12-21T07:53:17.414861",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716236/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T07:58:52.479189",
+      "fecha_publicacion": "2026-12-21T07:58:52.479205"
+    },
+    {
+      "producto": "sillon reclinable-E",
+      "titulo_usado": "butaca electrica masajeadora",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_db12e4404b46d621/Gemini_Generated_Image_db12e4404b46d621_v003.jpg"
+      ],
+      "descripcion_usada": "Mercancía con acabado limpio y funcional.",
+      "fecha_asignacion": "2026-12-21T07:53:17.415252",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716593/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:19:48.420505",
+      "fecha_publicacion": "2026-12-21T08:19:48.420514"
+    },
+    {
+      "producto": "sillon-E",
+      "titulo_usado": "butaca electrica reclinable",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_d6a2b046ca227ecb/Gemini_Generated_Image_d6a2b046ca227ecb_v003.jpg"
+      ],
+      "descripcion_usada": "Detalles claros y precio sin sorpresas. Modelo con acabado limpio y funcional.",
+      "fecha_asignacion": "2026-12-21T07:53:17.415627",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716543/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:17:33.180932",
+      "fecha_publicacion": "2026-12-21T08:17:33.180942"
+    },
+    {
+      "producto": "sillones reclinables-E",
+      "titulo_usado": "butaca electrica",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_f5adeedc5fc6dcca/Gemini_Generated_Image_f5adeedc5fc6dcca_v003.jpg"
+      ],
+      "descripcion_usada": "Destaca sobre otras opciones porque luce muy bien y aguanta el ritmo diario.",
+      "fecha_asignacion": "2026-12-21T07:53:17.416003",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727882/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:43:09.131689",
+      "fecha_publicacion": "2026-12-21T14:43:09.131700"
+    },
+    {
+      "producto": "sillones-E",
+      "titulo_usado": "butaca masajeadora",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_e8fefa84897acc6d/Gemini_Generated_Image_e8fefa84897acc6d_v003.jpg"
+      ],
+      "descripcion_usada": "Si busca algo duradero, le respondo en minutos. Si necesita ver más fotos, podemos conversarlo sin apuro.",
+      "fecha_asignacion": "2026-12-21T07:53:17.416449",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716280/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:02:10.475974",
+      "fecha_publicacion": "2026-12-21T08:02:10.475985"
+    },
+    {
+      "producto": "tocador-A",
+      "titulo_usado": "comoda",
+      "imagenes_usadas": [
+        "variantes_3Gemini_Generated_Image_8c5d0e636f74ba26/3Gemini_Generated_Image_8c5d0e636f74ba26_v003.jpg",
+        "variantes_Gemini_Generated_Image (38)/Gemini_Generated_Image (38)_v003.jpg",
+        "variantes_Gemini_Generated_Image_5cbee6c2e6ced33c/Gemini_Generated_Image_5cbee6c2e6ced33c_v003.jpg",
+        "variantes_Gemini_Generated_Image_e02d13c0aa914c3d/Gemini_Generated_Image_e02d13c0aa914c3d_v003.jpg"
+      ],
+      "descripcion_usada": "Comunicación clara desde el inicio. Sin compromiso alguno para consultar.",
+      "fecha_asignacion": "2026-12-21T07:53:17.417653",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727490/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:28:41.804182",
+      "fecha_publicacion": "2026-12-21T14:28:41.804192"
+    },
+    {
+      "producto": "tocadores-A",
+      "titulo_usado": "comodas",
+      "imagenes_usadas": [
+        "variantes_4Gemini_Generated_Image (40)/4Gemini_Generated_Image (40)_v003.jpg",
+        "variantes_Gemini_Generated_Image (44)/Gemini_Generated_Image (44)_v003.jpg",
+        "variantes_Gemini_Generated_Image (52)/Gemini_Generated_Image (52)_v003.jpg",
+        "variantes_Gemini_Generated_Image_01a016ba2b456877/Gemini_Generated_Image_01a016ba2b456877_v003.jpg"
+      ],
+      "descripcion_usada": "Un artículo práctico ideal para darle un toque distinto a su espacio.",
+      "fecha_asignacion": "2026-12-21T07:53:17.418862",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727630/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:33:01.189599",
+      "fecha_publicacion": "2026-12-21T14:33:01.189611"
+    },
+    {
+      "producto": "vanity-A",
+      "titulo_usado": "coqueta",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_726e9902da5eb871/1Gemini_Generated_Image_726e9902da5eb871_v003.jpg",
+        "variantes_Gemini_Generated_Image (41)/Gemini_Generated_Image (41)_v003.jpg",
+        "variantes_Gemini_Generated_Image_7251636786cf112b/Gemini_Generated_Image_7251636786cf112b_v003.jpg",
+        "variantes_Gemini_Generated_Image_920516ffccbb0640/Gemini_Generated_Image_920516ffccbb0640_v003.jpg"
+      ],
+      "descripcion_usada": "Servicio ágil pensada para que quede satisfecho. Podemos entregar según su disponibilidad.",
+      "fecha_asignacion": "2026-12-21T07:53:17.420082",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717576/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:02:43.740952",
+      "fecha_publicacion": "2026-12-21T09:02:43.740961"
+    },
+    {
+      "producto": "vanitys-A",
+      "titulo_usado": "coquetas",
+      "imagenes_usadas": [
+        "variantes_2Gemini_Generated_Image_ada543930b480434/2Gemini_Generated_Image_ada543930b480434_v003.jpg",
+        "variantes_Gemini_Generated_Image (42)/Gemini_Generated_Image (42)_v003.jpg",
+        "variantes_Gemini_Generated_Image_48b05477e72fc63a/Gemini_Generated_Image_48b05477e72fc63a_v003.jpg",
+        "variantes_Gemini_Generated_Image_aeab4d757666315d/Gemini_Generated_Image_aeab4d757666315d_v003.jpg"
+      ],
+      "descripcion_usada": "Ofrecemos flexibilidad para coordinar mensajería o recogida tanto en chat como en persona.",
+      "fecha_asignacion": "2026-12-21T07:53:17.421324",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727678/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:34:50.181343",
+      "fecha_publicacion": "2026-12-21T14:34:50.181352"
+    },
+    {
+      "producto": "zapatera",
+      "titulo_usado": "Zapateras de madera",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_162fcdc09e0bd257/1Gemini_Generated_Image_162fcdc09e0bd257_v003.jpg",
+        "variantes_Gemini_Generated_Image (15)/Gemini_Generated_Image (15)_v003.jpg",
+        "variantes_Gemini_Generated_Image_50062ce8d28183d5/Gemini_Generated_Image_50062ce8d28183d5_v003.jpg"
+      ],
+      "descripcion_usada": "Mercancía listo para usar desde el primer momento.",
+      "fecha_asignacion": "2026-12-21T07:53:17.422268",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59716568/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:18:38.681028",
+      "fecha_publicacion": "2026-12-21T08:18:38.681037"
+    },
+    {
+      "producto": "zapatera de madera",
+      "titulo_usado": "Zapatera",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image (60)/1Gemini_Generated_Image (60)_v003.jpg",
+        "variantes_Gemini_Generated_Image (14)/Gemini_Generated_Image (14)_v003.jpg",
+        "variantes_Gemini_Generated_Image_423d1214a782d12a/Gemini_Generated_Image_423d1214a782d12a_v003.jpg"
+      ],
+      "descripcion_usada": "Realizamos entregas previa coordinación por chat.",
+      "fecha_asignacion": "2026-12-21T07:53:17.423261",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717938/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:18:15.425594",
+      "fecha_publicacion": "2026-12-21T09:18:15.425604"
+    },
+    {
+      "producto": "zapatera giratoria",
+      "titulo_usado": "Zapatera giratoria",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_dad09e3c9bdeb4d3 (1)/Gemini_Generated_Image_dad09e3c9bdeb4d3 (1)_v003.jpg"
+      ],
+      "descripcion_usada": "Muchos clientes lo eligen porque cumple exactamente con lo que promete en las fotos.",
+      "fecha_asignacion": "2026-12-21T07:53:17.423642",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727646/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:33:34.785592",
+      "fecha_publicacion": "2026-12-21T14:33:34.785602"
+    },
+    {
+      "producto": "zapateras",
+      "titulo_usado": "Zapatera de madera",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_2daf74d576890579/Gemini_Generated_Image_2daf74d576890579_v003.jpg",
+        "variantes_Gemini_Generated_Image_894d15a5402d60cd/Gemini_Generated_Image_894d15a5402d60cd_v003.jpg",
+        "variantes_Gemini_Generated_Image_b9cf0d4b5ea7f254/Gemini_Generated_Image_b9cf0d4b5ea7f254_v003.jpg"
+      ],
+      "descripcion_usada": "Ideal para quienes buscan durabilidad desde el primer día. Hábleme por este medio sin ningún compromiso.",
+      "fecha_asignacion": "2026-12-21T07:53:17.424584",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717853/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T09:15:13.030263",
+      "fecha_publicacion": "2026-12-21T09:15:13.030273"
+    },
+    {
+      "producto": "zapateras de madera",
+      "titulo_usado": "Zapateras",
+      "imagenes_usadas": [
+        "variantes_1Gemini_Generated_Image_9684c16a5e0a5743/1Gemini_Generated_Image_9684c16a5e0a5743_v003.jpg",
+        "variantes_Gemini_Generated_Image (13)/Gemini_Generated_Image (13)_v003.jpg",
+        "variantes_Gemini_Generated_Image_887774a28270fe23/Gemini_Generated_Image_887774a28270fe23_v003.jpg"
+      ],
+      "descripcion_usada": "Llevamos el producto con total puntualidad. Déjeme su mensaje y le respondo al momento.",
+      "fecha_asignacion": "2026-12-21T07:53:17.425526",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59717442/_/manage?action=created",
+      "intentos": 1,
+      "fecha_ultimo_intento": "2026-12-21T08:56:57.257228",
+      "fecha_publicacion": "2026-12-21T08:56:57.257238"
+    },
+    {
+      "producto": "zapateras giratorias",
+      "titulo_usado": "Zapateras giratorias",
+      "imagenes_usadas": [
+        "variantes_Gemini_Generated_Image_dad09e3c9bdeb4d3/Gemini_Generated_Image_dad09e3c9bdeb4d3_v003.jpg"
+      ],
+      "descripcion_usada": "Un producto útil y resistente excelente para darle un toque distinto a su espacio.",
+      "fecha_asignacion": "2026-12-21T07:53:17.425900",
+      "estado": "publicado",
+      "url_revolico": "https://www.revolico.com/item/59727857/_/manage?action=created",
+      "intentos": 2,
+      "fecha_ultimo_intento": "2026-12-21T14:42:02.852954",
+      "fecha_publicacion": "2026-12-21T14:42:02.852965"
     }
   ]
 }
